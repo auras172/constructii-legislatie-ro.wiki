@@ -1,0 +1,55 @@
+# Tracked acts
+
+This page lists the initial construction-related acts tracked by the repository.
+
+The wiki is an overview only. The repository metadata files are the source of truth for machine-readable fields.
+
+## Full-text import
+
+### Legea 50/1991
+
+- Status in repo: full official-source text imported.
+- Domain: authorization / construction works.
+- Repository file: `legi/lege-50-1991.md`
+- Metadata file: `metadata/acts/lege-50-1991.json`
+- Source: Portal Legislativ / legislatie.just.ro.
+
+## Metadata-only entries
+
+These entries are tracked as metadata and source references only. They do not yet contain full legal text in the repository.
+
+### Legea 10/1995
+
+- Topic: quality in construction.
+- Repository status: metadata-only.
+- Next likely task: full official-source import with import log.
+
+### Legea 350/2001
+
+- Topic: urbanism / territory planning.
+- Repository status: metadata-only.
+
+### Ordin MDRAP 839/2009
+
+- Topic: construction authorization methodology.
+- Repository status: metadata-only.
+
+### HG 343/2017
+
+- Topic: reception of construction works.
+- Repository status: metadata-only.
+
+## Relationship graph
+
+The repository now supports relationship fields such as:
+
+- `related_acts`
+- `implements`
+- `amends`
+- `amended_by`
+
+These fields help build a graph between acts without inventing legal interpretation. A relationship should always be backed by source evidence or marked as TODO/UNVERIFIED.
+
+## Import policy
+
+Do not add full text unless the source and reuse basis are acceptable under the repository policy. If unclear, keep metadata, source links, and TODO placeholders only.
