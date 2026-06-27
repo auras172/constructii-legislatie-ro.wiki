@@ -1,6 +1,7 @@
 ## constructii-legislatie-ro
 
 - [[Home]]
+- [[Project status]]
 - [[Tracked acts]]
 - [[Metadata model]]
 - [[Contribution guide]]

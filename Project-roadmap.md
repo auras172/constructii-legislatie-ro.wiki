@@ -4,13 +4,13 @@ This roadmap summarizes the current direction of `constructii-legislatie-ro`.
 
 ## Phase 0 — Foundation
 
-Status: mostly complete.
+Status: complete for MVP.
 
 - Repository structure.
 - README, disclaimer, contribution rules.
 - Metadata schema.
 - AGENTS.md and AI contributor workflow.
-- Initial official-source import.
+- Initial official-source imports.
 - Import logs.
 - Validation scripts.
 - Static website.
@@ -20,15 +20,22 @@ Status: mostly complete.
 
 Goal: build a reliable source-backed base layer.
 
-Priority candidates:
+Done:
 
-1. Legea 10/1995
-2. Legea 350/2001
-3. Ordin MDRAP 839/2009
-4. HG 343/2017
-5. P118 references, subject to rights/source review
-6. ISCIR prescriptions, metadata first
-7. ANRE authorization references, metadata first
+- Legea 50/1991 — full official-source text import.
+- Legea 10/1995 — full official-source text import.
+- Legea 350/2001 — metadata-only.
+- Ordin MDRAP 839/2009 — metadata-only.
+- HG 343/2017 — metadata-only.
+
+Next priority candidates:
+
+1. Legea 350/2001 full-text import.
+2. Ordin MDRAP 839/2009 full-text import.
+3. HG 343/2017 full-text import.
+4. P118 references, subject to rights/source review.
+5. ISCIR prescriptions, metadata first.
+6. ANRE authorization references, metadata first.
 
 Each full-text import should include an import log.
 
@@ -36,9 +43,9 @@ Each full-text import should include an import log.
 
 Goal: make the repository useful as a knowledge graph.
 
-- Related acts.
-- Implementing acts.
-- Amending acts.
+- Related acts — initial support added.
+- Implementing acts — schema support added.
+- Amending acts — schema support added.
 - Stable anchor conventions.
 - Provenance per relationship.
 

@@ -4,7 +4,7 @@ This page lists the initial construction-related acts tracked by the repository.
 
 The wiki is an overview only. The repository metadata files are the source of truth for machine-readable fields.
 
-## Full-text import
+## Full-text imports
 
 ### Legea 50/1991
 
@@ -14,15 +14,18 @@ The wiki is an overview only. The repository metadata files are the source of tr
 - Metadata file: `metadata/acts/lege-50-1991.json`
 - Source: Portal Legislativ / legislatie.just.ro.
 
+### Legea 10/1995
+
+- Status in repo: full official-source text imported.
+- Topic: quality in construction.
+- Repository file: `legi/lege-10-1995.md`
+- Metadata file: `metadata/acts/lege-10-1995.json`
+- Import log: `import-log/2026-06-27-lege-10-1995.md`
+- Source: Portal Legislativ / legislatie.just.ro.
+
 ## Metadata-only entries
 
 These entries are tracked as metadata and source references only. They do not yet contain full legal text in the repository.
-
-### Legea 10/1995
-
-- Topic: quality in construction.
-- Repository status: metadata-only.
-- Next likely task: full official-source import with import log.
 
 ### Legea 350/2001
 

@@ -18,19 +18,22 @@ The project keeps construction-related Romanian legal references in a Git-friend
 
 ## Current status
 
-- One full official-source text import: **Legea 50/1991**.
-- Four additional metadata-only entries:
+- Two full official-source text imports:
+  - Legea 50/1991
   - Legea 10/1995
+- Three additional metadata-only entries:
   - Legea 350/2001
   - Ordin MDRAP 839/2009
   - HG 343/2017
 - Metadata schema includes v2 fields and relationship fields between acts.
+- Import logs record source/provenance for full-text imports.
 - Static website is built with Next.js and deployed through Vercel.
 - CI validates metadata, Markdown hygiene, metadata/frontmatter parity, and site build.
 
 ## Start here
 
 - [[Tracked acts]]
+- [[Project status]]
 - [[Metadata model]]
 - [[Contribution guide]]
 - [[Contribution guide#non-technical-contributors|Non-technical contributors]]

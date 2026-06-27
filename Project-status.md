@@ -1,0 +1,125 @@
+# Project status
+
+Last updated: 2026-06-27.
+
+This page summarizes what has been completed so far in `constructii-legislatie-ro`.
+
+The GitHub repository remains the source of truth. This wiki is a human-readable project overview.
+
+## Current repository state
+
+- Public repository: `auras172/constructii-legislatie-ro`
+- Public wiki: enabled and populated.
+- Static website: Next.js App Router under `site/`.
+- Validation: metadata, Markdown hygiene, metadata/frontmatter parity, site build, CodeQL, Vercel preview.
+- License model: MIT for original project structure/code/docs; imported official text has source-specific provenance and reuse notes.
+- Disclaimer: not legal advice and not an official government source.
+
+## Completed milestones
+
+### Repository foundation
+
+- Initial repository structure.
+- README, disclaimer, contribution rules, code of conduct.
+- MIT license.
+- Metadata schema.
+- Source tracking notes.
+- Examples and templates.
+- AGENTS.md for human + AI contributor rules.
+- PROMPTS.md for reusable AI-assisted contribution prompts.
+- AI contributor onboarding documentation.
+
+### Official text and metadata
+
+- Legea 50/1991 imported as full official-source Markdown text.
+- Legea 10/1995 imported as full official-source Markdown text.
+- Metadata-only entries added for:
+  - Legea 350/2001
+  - Ordin MDRAP 839/2009
+  - HG 343/2017
+- Import logs added for full-text imports.
+- Metadata schema expanded with v2 fields.
+- Relationship fields added:
+  - `related_acts`
+  - `implements`
+  - `amends`
+  - `amended_by`
+
+### Provenance and validation
+
+- `COPYRIGHT_NOTES.md` added.
+- PR template added with source/provenance checklist.
+- Anchor convention documented.
+- Metadata model documented.
+- Validation scripts added:
+  - `validate-metadata.mjs`
+  - `check-markdown-hygiene.mjs`
+  - `check-metadata-parity.mjs`
+- CI validates metadata/frontmatter parity.
+
+### Website
+
+- Static Next.js site added under `site/`.
+- Romanian UI.
+- Per-act pages.
+- Provenance pages.
+- Static search with Pagefind.
+- Relationship display on per-act pages.
+- Vercel configuration.
+- Vercel Web Analytics.
+- Site build workflow.
+
+### Community and collaboration
+
+- Wiki populated.
+- Non-technical contributor workflow documented in Romanian and English.
+- GitHub Discussions welcome thread updated with non-technical contribution instructions.
+- Public project positioning clarified: infrastructure for humans, Git, search, and AI.
+
+## Recent PR history
+
+- #1 — Initial positioning and MVP structure.
+- #2 — Legea 50/1991 metadata.
+- #3 — Official text reuse policy.
+- #4 — Legea 50/1991 full official-source import.
+- #5 — Project infrastructure roadmap and validation.
+- #10 — AI contributor guide.
+- #24 — Open-source agent rules.
+- #25 — Static Next.js site.
+- #26 — Metadata and contribution infrastructure consolidation.
+- #27 — Vercel Web Analytics.
+- #28 — Per-act pages, provenance, search, site CI.
+- #29 — Metadata/frontmatter parity check.
+- #31 — Act relationship graph and four metadata-only acts.
+- #33 — Legea 10/1995 full official-source import.
+
+## Current tracked acts
+
+Full-text imports:
+
+- Legea 50/1991
+- Legea 10/1995
+
+Metadata-only:
+
+- Legea 350/2001
+- Ordin MDRAP 839/2009
+- HG 343/2017
+
+## Next practical steps
+
+Recommended next PRs:
+
+1. Import Legea 350/2001 with provenance.
+2. Add repository Open Graph image after final approval.
+3. Add GitHub issues for non-technical contributors and `good first issue` tasks.
+4. Add automated checks for `OFFICIAL_TEXT_START` / `OFFICIAL_TEXT_END` and import-log presence.
+5. Improve site badges for `text complet` vs `metadata-only`.
+
+## Guardrails
+
+- Do not import unofficial text.
+- Do not copy commercial legal database content.
+- Do not add legal interpretation as fact.
+- Do not add a chatbot until source/provenance and citation discipline are stronger.
+- Keep one act or one infrastructure change per pull request.
