@@ -33,6 +33,7 @@ The project keeps construction-related Romanian legal references in a Git-friend
 - [[Tracked acts]]
 - [[Metadata model]]
 - [[Contribution guide]]
+- [[Contribution guide#non-technical-contributors|Non-technical contributors]]
 - [[Project roadmap]]
 - [[Website]]
 - [[Disclaimer]]
