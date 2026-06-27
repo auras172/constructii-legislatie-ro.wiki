@@ -3,7 +3,7 @@
 The repository includes a small static website under:
 
 ```text
-site/
+site/ https://constructii-legislatie-mr0fgj81f-auras172s-org.vercel.app/about/
 ```
 
 It is built with Next.js App Router and static export.
