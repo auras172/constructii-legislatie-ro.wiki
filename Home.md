@@ -14,7 +14,7 @@ The project keeps construction-related Romanian legal references in a Git-friend
 - JSON metadata for machine-readable indexing.
 - Import logs for provenance.
 - Git history for diffs and review.
-- A small static website for browsing.
+- A small static website for browsing - https://constructii-legislatie-mr0fgj81f-auras172s-org.vercel.app/about/
 
 ## Current status
 
