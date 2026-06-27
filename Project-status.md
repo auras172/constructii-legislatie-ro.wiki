@@ -33,8 +33,8 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 
 - Legea 50/1991 imported as full official-source Markdown text.
 - Legea 10/1995 imported as full official-source Markdown text.
+- Legea 350/2001 imported as full official-source Markdown text from a 2016 Portal Legislativ snapshot.
 - Metadata-only entries added for:
-  - Legea 350/2001
   - Ordin MDRAP 839/2009
   - HG 343/2017
 - Import logs added for full-text imports.
@@ -92,6 +92,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - #29 — Metadata/frontmatter parity check.
 - #31 — Act relationship graph and four metadata-only acts.
 - #33 — Legea 10/1995 full official-source import.
+- #34 — Legea 350/2001 full official-source import.
 
 ## Current tracked acts
 
@@ -99,22 +100,27 @@ Full-text imports:
 
 - Legea 50/1991
 - Legea 10/1995
+- Legea 350/2001
 
 Metadata-only:
 
-- Legea 350/2001
 - Ordin MDRAP 839/2009
 - HG 343/2017
+
+Important caveat:
+
+- Legea 350/2001 was imported from the Portal Legislativ 2016 snapshot. The import log records that newer portal versions exist up to 2026. A follow-up should reconcile the repository text with the latest consolidated version.
 
 ## Next practical steps
 
 Recommended next PRs:
 
-1. Import Legea 350/2001 with provenance.
-2. Add repository Open Graph image after final approval.
-3. Add GitHub issues for non-technical contributors and `good first issue` tasks.
-4. Add automated checks for `OFFICIAL_TEXT_START` / `OFFICIAL_TEXT_END` and import-log presence.
-5. Improve site badges for `text complet` vs `metadata-only`.
+1. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
+2. Import Ordin MDRAP 839/2009 with provenance.
+3. Add repository Open Graph image after final approval.
+4. Add GitHub issues for non-technical contributors and `good first issue` tasks.
+5. Add automated checks for `OFFICIAL_TEXT_START` / `OFFICIAL_TEXT_END` and import-log presence.
+6. Improve site badges for `text complet` vs `metadata-only`.
 
 ## Guardrails
 

@@ -23,14 +23,19 @@ The wiki is an overview only. The repository metadata files are the source of tr
 - Import log: `import-log/2026-06-27-lege-10-1995.md`
 - Source: Portal Legislativ / legislatie.just.ro.
 
+### Legea 350/2001
+
+- Status in repo: full official-source text imported.
+- Topic: urbanism / territory planning.
+- Repository file: `legi/lege-350-2001.md`
+- Metadata file: `metadata/acts/lege-350-2001.json`
+- Import log: `import-log/2026-06-27-lege-350-2001.md`
+- Source: Portal Legislativ / legislatie.just.ro.
+- Caveat: imported snapshot is from 2016; newer Portal Legislativ versions exist up to 2026 and should be reconciled in a follow-up.
+
 ## Metadata-only entries
 
 These entries are tracked as metadata and source references only. They do not yet contain full legal text in the repository.
-
-### Legea 350/2001
-
-- Topic: urbanism / territory planning.
-- Repository status: metadata-only.
 
 ### Ordin MDRAP 839/2009
 

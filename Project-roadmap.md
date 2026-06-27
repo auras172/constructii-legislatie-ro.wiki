@@ -24,13 +24,13 @@ Done:
 
 - Legea 50/1991 — full official-source text import.
 - Legea 10/1995 — full official-source text import.
-- Legea 350/2001 — metadata-only.
+- Legea 350/2001 — full official-source text import from a 2016 Portal Legislativ snapshot; latest-version reconciliation remains open.
 - Ordin MDRAP 839/2009 — metadata-only.
 - HG 343/2017 — metadata-only.
 
 Next priority candidates:
 
-1. Legea 350/2001 full-text import.
+1. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
 2. Ordin MDRAP 839/2009 full-text import.
 3. HG 343/2017 full-text import.
 4. P118 references, subject to rights/source review.

@@ -18,11 +18,11 @@ The project keeps construction-related Romanian legal references in a Git-friend
 
 ## Current status
 
-- Two full official-source text imports:
+- Three full official-source text imports:
   - Legea 50/1991
   - Legea 10/1995
-- Three additional metadata-only entries:
-  - Legea 350/2001
+  - Legea 350/2001 (2016 snapshot; newer Portal Legislativ versions exist and reconciliation is a follow-up)
+- Two additional metadata-only entries:
   - Ordin MDRAP 839/2009
   - HG 343/2017
 - Metadata schema includes v2 fields and relationship fields between acts.
