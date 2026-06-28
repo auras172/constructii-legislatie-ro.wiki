@@ -129,6 +129,7 @@ Metadata-only entries:
 - #88 — Repository Bootstrap Template.
 - #90 — Fix stale INDEX.md anchor note (anchors present since PR #75).
 - #91 — OCKI README rewrite, repository Open Graph image, health report refresh.
+- #92 — Resolve HG 343/2017 article heading/count ambiguity (Closes #45).
 
 ## Next practical steps
 
