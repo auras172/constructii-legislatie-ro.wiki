@@ -30,15 +30,24 @@ Done:
 - Legea 372/2005 — full official-source text import for nZEB / building energy performance.
 - Legea 307/2006 — full official-source text import for fire safety / apărarea împotriva incendiilor.
 - OUG 195/2005 — full official-source text import for environmental protection.
+- Legea 292/2018 — full official-source text import for environmental impact assessment.
+- Legea 319/2006 — full official-source text import for SSM.
+- HG 300/2006 — full official-source text import for temporary/mobile construction sites.
+- Legea 481/2004 — full official-source text import for civil protection.
+- OUG 21/2004 — full official-source text import for emergency management.
+- P 118-2025 — metadata-only entry for fire safety construction norm.
+- P 130-2025 — metadata-only entry for in-use construction monitoring.
+- Mc 001-2022 — metadata-only entry for building energy performance calculation.
 
 Next priority candidates:
 
-1. Resolve HG 343/2017 article heading/count ambiguity.
-2. Enforce canonical PR Evidence Footer in PR template.
-3. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
-4. P118 references, subject to rights/source review.
-5. ISCIR prescriptions, metadata first.
-6. ANRE authorization references, metadata first.
+1. P 100-1/2013 — metadata-only entry for seismic design of new buildings.
+2. NP 007-2025 — metadata-only entry for reinforced concrete frame structures.
+3. NP 133-2022 Vol. I-III — metadata-only entries for water supply and sewerage systems.
+4. Resolve HG 343/2017 article heading/count ambiguity.
+5. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
+6. ISCIR prescriptions, metadata first.
+7. ANRE authorization references, metadata first.
 
 Each full-text import should include an import log.
 
@@ -70,6 +79,8 @@ Goal: make the dataset safe for search and RAG.
 - Stable citations.
 - Structured provenance.
 - Verified Excerpts vs Generated Output boundary documented in README.
+- Central `INDEX.md` status matrix added for humans and AI agents.
+- MDLPA construction regulations backlog mapped for next metadata-only imports.
 - Clear no-legal-advice boundaries.
 - Redaction and copyright hygiene.
 

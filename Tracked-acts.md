@@ -88,6 +88,59 @@ The wiki is an overview only. The repository metadata files are the source of tr
 - Structure: 105 articles, 16 chapters, 0 annexes.
 - Caveat: metadata records `consolidated_as_of: 2022-04-07`; official sources remain authoritative.
 
+### Legea 292/2018
+
+- Status in repo: full official-source text imported.
+- Topic: environmental impact assessment.
+- Repository file: `legi/lege-292-2018.md`
+- Metadata file: `metadata/acts/lege-292-2018.json`
+- Import log: `import-log/2026-06-28-lege-292-2018.md`
+- Source: Portal Legislativ / legislatie.just.ro.
+- Structure: 34 articles, 5 annexes.
+- Caveat: metadata notes an unidentified 13.03.2026 modifying act in inline annotations.
+
+### Legea 319/2006
+
+- Status in repo: full official-source text imported.
+- Topic: securitate și sănătate în muncă.
+- Repository file: `legi/lege-319-2006.md`
+- Metadata file: `metadata/acts/lege-319-2006.json`
+- Import log: `import-log/2026-06-28-lege-319-2006.md`
+- Source: Portal Legislativ / legislatie.just.ro.
+- Structure: 53 articles, 0 annexes.
+
+### HG 300/2006
+
+- Status in repo: full official-source text imported.
+- Topic: cerințe minime SSM pentru șantiere temporare sau mobile.
+- Repository file: `legi/hg-300-2006.md`
+- Metadata file: `metadata/acts/hg-300-2006.json`
+- Import log: `import-log/2026-06-28-hg-300-2006.md`
+- Source: Portal Legislativ / legislatie.just.ro.
+- Structure: 73 articles, 4 annexes.
+
+### Legea 481/2004
+
+- Status in repo: full official-source text imported.
+- Topic: protecție civilă / situații de urgență.
+- Repository file: `legi/lege-481-2004.md`
+- Metadata file: `metadata/acts/lege-481-2004.json`
+- Import log: `import-log/2026-06-28-lege-481-2004.md`
+- Source: Portal Legislativ / legislatie.just.ro.
+- Structure: 82 articles, 0 annexes.
+- Caveat: domain is tracked under `incendiu` because the schema has no dedicated `protectie-civila` domain.
+
+### OUG 21/2004
+
+- Status in repo: full official-source text imported.
+- Topic: Sistemul Național de Management al Situațiilor de Urgență.
+- Repository file: `legi/oug-21-2004.md`
+- Metadata file: `metadata/acts/oug-21-2004.json`
+- Import log: `import-log/2026-06-28-oug-21-2004.md`
+- Source: Portal Legislativ / legislatie.just.ro.
+- Structure: 47 articles, 2 annexes.
+- Caveat: both annexes are recorded as abrogated.
+
 ## Metadata-only entries
 
 ### Normativ P 118-2025
