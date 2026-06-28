@@ -26,11 +26,11 @@ Done:
 - Legea 10/1995 — full official-source text import.
 - Legea 350/2001 — full official-source text import from a 2016 Portal Legislativ snapshot; latest-version reconciliation remains open.
 - Ordin MDRAP 839/2009 — full official-source text import (ORDIN + NORMA combined; NORMA actualizată la 05.10.2022).
-- HG 343/2017 — metadata-only.
+- HG 343/2017 — full official-source text import; article heading/count convention needs a cleanup follow-up.
 
 Next priority candidates:
 
-1. HG 343/2017 full-text import.
+1. Resolve HG 343/2017 article heading/count ambiguity.
 2. Enforce canonical PR Evidence Footer in PR template.
 3. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
 4. P118 references, subject to rights/source review.

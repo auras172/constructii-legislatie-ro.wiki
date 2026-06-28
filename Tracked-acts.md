@@ -44,14 +44,16 @@ The wiki is an overview only. The repository metadata files are the source of tr
 - Structure: two separate Portal Legislativ documents combined — ORDIN (3 articles) and NORMA METODOLOGICĂ (82 articles), totaling 85 articles.
 - Caveat: the NORMA is actualizată la 05.10.2022; amendments after that date are not reflected. ORDIN (A): `/DetaliiDocument/156617`. NORMA (A): `/DetaliiDocument/259096`.
 
-## Metadata-only entries
-
-These entries are tracked as metadata and source references only. They do not yet contain full legal text in the repository.
-
 ### HG 343/2017
 
+- Status in repo: full official-source text imported.
 - Topic: reception of construction works.
-- Repository status: metadata-only.
+- Repository file: `legi/hg-343-2017.md`
+- Metadata file: `metadata/acts/hg-343-2017.json`
+- Import log: `import-log/2026-06-28-hg-343-2017.md`
+- Source: Portal Legislativ / legislatie.just.ro.
+- Structure: HG text plus Regulament; semantic count is 43 articles (3 HG + 40 Regulament).
+- Caveat: heading-based consumers may count 44 Markdown headings because one nested replacement heading appears inside `Articolul I`.
 
 ## Relationship graph
 

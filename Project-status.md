@@ -35,8 +35,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - Legea 10/1995 imported as full official-source Markdown text.
 - Legea 350/2001 imported as full official-source Markdown text from a 2016 Portal Legislativ snapshot.
 - Ordin MDRAP 839/2009 imported as full official-source Markdown text (ORDIN + NORMA combined; NORMA actualizată la 05.10.2022).
-- Metadata-only entry added for:
-  - HG 343/2017
+- HG 343/2017 imported as full official-source Markdown text.
 - Import logs added for all full-text imports.
 - Metadata schema expanded with v2 fields.
 - Relationship fields added:
@@ -93,6 +92,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - #33 — Legea 10/1995 full official-source import.
 - #34 — Legea 350/2001 full official-source import.
 - #35 — Ordin MDRAP 839/2009 full official-source import.
+- #36 — HG 343/2017 full official-source import.
 
 ## Current tracked acts
 
@@ -102,21 +102,19 @@ Full-text imports:
 - Legea 10/1995
 - Legea 350/2001
 - Ordin MDRAP 839/2009
-
-Metadata-only:
-
 - HG 343/2017
 
 Important caveats:
 
 - Legea 350/2001 was imported from the Portal Legislativ 2016 snapshot. The import log records that newer portal versions exist up to 2026. A follow-up should reconcile the repository text with the latest consolidated version.
 - Ordin MDRAP 839/2009 comprises two separate Portal Legislativ documents (ORDIN + NORMA) combined into one Markdown file. The NORMA is actualizată la 05.10.2022; amendments after that date are not reflected. Source: Portal Legislativ `/DetaliiDocument/156617` (ORDIN A) and `/DetaliiDocument/259096` (NORMA A).
+- HG 343/2017 has a semantic article count caveat: metadata records 43 articles (3 HG + 40 Regulament), while Markdown heading-based consumers may see 44 headings because one nested replacement heading appears inside `Articolul I`.
 
 ## Next practical steps
 
 Recommended next PRs:
 
-1. Import HG 343/2017 with provenance.
+1. Resolve the HG 343/2017 article heading/count ambiguity.
 2. Enforce canonical PR Evidence Footer in PR template.
 3. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
 4. Add repository Open Graph image after final approval.
