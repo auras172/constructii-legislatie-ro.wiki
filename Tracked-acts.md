@@ -88,6 +88,28 @@ The wiki is an overview only. The repository metadata files are the source of tr
 - Structure: 105 articles, 16 chapters, 0 annexes.
 - Caveat: metadata records `consolidated_as_of: 2022-04-07`; official sources remain authoritative.
 
+## Metadata-only entries
+
+### Normativ P 118-2025
+
+- Status in repo: metadata-only.
+- Topic: securitate la incendiu a construcțiilor.
+- Repository file: `legi/normativ-p118-2025.md`
+- Metadata file: `metadata/acts/normativ-p118-2025.json`
+- Import log: `import-log/2026-06-28-normativ-p118-2025.md`
+- Source: MDLPA reglementări tehnice + Monitorul Oficial reference.
+- Caveat: full text not imported; entry tracks official metadata and source references.
+
+### Mc 001-2022
+
+- Status in repo: metadata-only.
+- Topic: metodologia de calcul al performanței energetice a clădirilor / nZEB.
+- Repository file: `legi/metodologie-mc001-2022.md`
+- Metadata file: `metadata/acts/metodologie-mc001-2022.json`
+- Import log: `import-log/2026-06-28-metodologie-mc001-2022.md`
+- Source: MDLPA reglementări tehnice + Monitorul Oficial reference.
+- Caveat: schema currently maps `metodologie` to `normativ`; full text not imported.
+
 ## Relationship graph
 
 The repository now supports relationship fields such as:

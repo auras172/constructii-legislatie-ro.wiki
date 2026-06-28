@@ -103,6 +103,8 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - #48 — OUG 195/2005 full official-source import.
 - #50 — Verified Excerpts vs Generated Output README boundary.
 - #51 — GitHub and MIT visual links on the public site.
+- #61 — Normativ P 118-2025 metadata entry.
+- #63 — Mc 001-2022 metadata entry.
 
 ## Current tracked acts
 
@@ -116,6 +118,11 @@ Full-text imports:
 - Legea 372/2005
 - Legea 307/2006
 - OUG 195/2005
+
+Metadata-only entries:
+
+- Normativ P 118-2025
+- Mc 001-2022
 
 Important caveats:
 
