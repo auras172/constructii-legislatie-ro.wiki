@@ -41,13 +41,15 @@ Done:
 
 Next priority candidates:
 
-1. P 100-1/2013 — metadata-only entry for seismic design of new buildings.
-2. NP 007-2025 — metadata-only entry for reinforced concrete frame structures.
-3. NP 133-2022 Vol. I-III — metadata-only entries for water supply and sewerage systems.
-4. Resolve HG 343/2017 article heading/count ambiguity.
-5. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
-6. ISCIR prescriptions, metadata first.
-7. ANRE authorization references, metadata first.
+1. Resolve HG 343/2017 article heading/count ambiguity.
+2. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
+3. Add automated checks for `OFFICIAL_TEXT_START` / `OFFICIAL_TEXT_END` and import-log presence.
+4. Improve site badges for `text complet` vs `metadata-only`.
+5. P 100-1/2013 — metadata-only entry for seismic design of new buildings.
+6. NP 007-2025 — metadata-only entry for reinforced concrete frame structures.
+7. NP 133-2022 Vol. I-III — metadata-only entries for water supply and sewerage systems.
+8. ISCIR prescriptions, metadata first.
+9. ANRE authorization references, metadata first.
 
 Each full-text import should include an import log.
 

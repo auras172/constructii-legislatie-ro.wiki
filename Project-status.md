@@ -112,6 +112,8 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 
 ## Current tracked acts
 
+Summary: **13 full-text imports + 3 metadata-only entries**.
+
 Full-text imports:
 
 - Legea 50/1991
@@ -150,14 +152,13 @@ Important caveats:
 
 Recommended next PRs:
 
-1. Import P 100-1/2013 metadata (Cod seismic clădiri noi).
-2. Import NP 007-2025 metadata (cod structuri cadre beton armat).
-3. Import NP 133-2022 Vol. I-III metadata (apă-canal).
-4. Resolve the HG 343/2017 article heading/count ambiguity.
-5. Enforce canonical PR Evidence Footer in PR template.
-6. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
-7. Add automated checks for `OFFICIAL_TEXT_START` / `OFFICIAL_TEXT_END` and import-log presence.
-8. Improve site badges for `text complet` vs `metadata-only`.
+1. Resolve the HG 343/2017 article heading/count ambiguity.
+2. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
+3. Add automated checks for `OFFICIAL_TEXT_START` / `OFFICIAL_TEXT_END` and import-log presence.
+4. Improve site badges for `text complet` vs `metadata-only`.
+5. Import P 100-1/2013 metadata (Cod seismic clădiri noi).
+6. Import NP 007-2025 metadata (cod structuri cadre beton armat).
+7. Import NP 133-2022 Vol. I-III metadata (apă-canal).
 
 ## Guardrails
 
