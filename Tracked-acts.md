@@ -55,6 +55,17 @@ The wiki is an overview only. The repository metadata files are the source of tr
 - Structure: HG text plus Regulament; semantic count is 43 articles (3 HG + 40 Regulament).
 - Caveat: heading-based consumers may count 44 Markdown headings because one nested replacement heading appears inside `Articolul I`.
 
+### Legea 372/2005
+
+- Status in repo: full official-source text imported.
+- Topic: building energy performance / nZEB.
+- Repository file: `legi/lege-372-2005.md`
+- Metadata file: `metadata/acts/lege-372-2005.json`
+- Import log: `import-log/2026-06-28-lege-372-2005.md`
+- Source: Portal Legislativ / legislatie.just.ro.
+- Structure: 43 articles, 18 chapters, 0 annexes.
+- Caveat: metadata records `consolidated_as_of: 2024-07-25`; official sources remain authoritative.
+
 ## Relationship graph
 
 The repository now supports relationship fields such as:
