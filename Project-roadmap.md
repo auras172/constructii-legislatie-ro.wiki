@@ -29,6 +29,7 @@ Done:
 - HG 343/2017 — full official-source text import; article heading/count convention needs a cleanup follow-up.
 - Legea 372/2005 — full official-source text import for nZEB / building energy performance.
 - Legea 307/2006 — full official-source text import for fire safety / apărarea împotriva incendiilor.
+- OUG 195/2005 — full official-source text import for environmental protection.
 
 Next priority candidates:
 

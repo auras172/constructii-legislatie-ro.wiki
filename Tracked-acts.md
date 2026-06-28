@@ -77,6 +77,17 @@ The wiki is an overview only. The repository metadata files are the source of tr
 - Structure: 58 articles, 0 annexes.
 - Caveat: metadata records `consolidated_as_of: 2026-03-13`; official sources remain authoritative.
 
+### OUG 195/2005
+
+- Status in repo: full official-source text imported.
+- Topic: environmental protection.
+- Repository file: `legi/oug-195-2005.md`
+- Metadata file: `metadata/acts/oug-195-2005.json`
+- Import log: `import-log/2026-06-28-oug-195-2005.md`
+- Source: Portal Legislativ / legislatie.just.ro.
+- Structure: 105 articles, 16 chapters, 0 annexes.
+- Caveat: metadata records `consolidated_as_of: 2022-04-07`; official sources remain authoritative.
+
 ## Relationship graph
 
 The repository now supports relationship fields such as:

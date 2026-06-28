@@ -38,6 +38,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - HG 343/2017 imported as full official-source Markdown text.
 - Legea 372/2005 imported as full official-source Markdown text for nZEB / building energy performance.
 - Legea 307/2006 imported as full official-source Markdown text for fire safety / apărarea împotriva incendiilor.
+- OUG 195/2005 imported as full official-source Markdown text for environmental protection.
 - Import logs added for all full-text imports.
 - Metadata schema expanded with v2 fields.
 - Relationship fields added:
@@ -97,6 +98,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - #36 — HG 343/2017 full official-source import.
 - #38 — Legea 372/2005 full official-source import.
 - #47 — Legea 307/2006 full official-source import.
+- #48 — OUG 195/2005 full official-source import.
 
 ## Current tracked acts
 
@@ -109,6 +111,7 @@ Full-text imports:
 - HG 343/2017
 - Legea 372/2005
 - Legea 307/2006
+- OUG 195/2005
 
 Important caveats:
 
@@ -117,6 +120,7 @@ Important caveats:
 - HG 343/2017 has a semantic article count caveat: metadata records 43 articles (3 HG + 40 Regulament), while Markdown heading-based consumers may see 44 headings because one nested replacement heading appears inside `Articolul I`.
 - Legea 372/2005 metadata records `consolidated_as_of: 2024-07-25` and `domain: nzeb`; Portal Legislativ remains the official source.
 - Legea 307/2006 metadata records `consolidated_as_of: 2026-03-13` and `domain: incendiu`; Portal Legislativ remains the official source.
+- OUG 195/2005 metadata records `consolidated_as_of: 2022-04-07` and `domain: mediu`; Portal Legislativ remains the official source.
 
 ## Next practical steps
 
