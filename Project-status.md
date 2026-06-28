@@ -130,6 +130,7 @@ Metadata-only entries:
 - #90 — Fix stale INDEX.md anchor note (anchors present since PR #75).
 - #91 — OCKI README rewrite, repository Open Graph image, health report refresh.
 - #92 — Resolve HG 343/2017 article heading/count ambiguity (Closes #45).
+- #93 — Document P 130-2025 effective_date anomaly as official-source anomaly (Closes #73).
 
 ## Next practical steps
 
