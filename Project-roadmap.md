@@ -69,6 +69,7 @@ Goal: make the dataset safe for search and RAG.
 - Source-backed excerpts.
 - Stable citations.
 - Structured provenance.
+- Verified Excerpts vs Generated Output boundary documented in README.
 - Clear no-legal-advice boundaries.
 - Redaction and copyright hygiene.
 

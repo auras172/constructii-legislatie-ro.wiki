@@ -53,6 +53,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - PR template added with source/provenance checklist.
 - Anchor convention documented.
 - Metadata model documented.
+- README documents the Verified Excerpts vs Generated Output boundary for future search/RAG workflows.
 - Validation scripts added:
   - `validate-metadata.mjs`
   - `check-markdown-hygiene.mjs`
@@ -99,6 +100,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - #38 — Legea 372/2005 full official-source import.
 - #47 — Legea 307/2006 full official-source import.
 - #48 — OUG 195/2005 full official-source import.
+- #50 — Verified Excerpts vs Generated Output README boundary.
 
 ## Current tracked acts
 
