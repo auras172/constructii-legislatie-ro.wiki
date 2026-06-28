@@ -14,23 +14,21 @@ The project keeps construction-related Romanian legal references in a Git-friend
 - JSON metadata for machine-readable indexing.
 - Import logs for provenance.
 - Git history for diffs and review.
-- A small static website for browsing - https://constructii-legislatie-mr0fgj81f-auras172s-org.vercel.app/about/
+- Citation engine with canonical `#art-N` anchors for every article.
+- Auto-detected cross-reference graph between acts.
+- A small static website for browsing.
 
-## Current status
+## Current status (2026-06-28)
 
-- Eight full official-source text imports:
-  - Legea 50/1991
-  - Legea 10/1995
-  - Legea 350/2001 (2016 snapshot; newer Portal Legislativ versions exist and reconciliation is a follow-up)
-  - Ordin MDRAP 839/2009
-  - HG 343/2017
-  - Legea 372/2005
-  - Legea 307/2006
-  - OUG 195/2005
-- Metadata schema includes v2 fields and relationship fields between acts.
-- Import logs record source/provenance for full-text imports.
-- Static website is built with Next.js and deployed through Vercel.
-- CI validates metadata, Markdown hygiene, metadata/frontmatter parity, and site build.
+- **16 acts tracked** — 13 full official-source text imports + 3 metadata-only entries.
+- **799 canonical article anchors** across all full-text acts (`#art-N` format, linkable directly).
+- **Citation index** in `citations/citation-index.json` — every article mapped to its anchor and line number.
+- **Cross-reference graph** in `cross-references/` — 272 references auto-detected; 42 resolved to known slugs.
+- **Changelog** auto-generated from git history in `CHANGELOG.md` and `reports/changelog.json`.
+- **Repository health dashboard** in `reports/repository-health.md` — score 97.5/100.
+- Metadata schema v2 with relationship fields between acts.
+- Import logs record source/provenance for all imports.
+- CI validates metadata, Markdown hygiene, metadata/frontmatter parity, official text integrity, citation anchors, and health report.
 
 ## Start here
 
