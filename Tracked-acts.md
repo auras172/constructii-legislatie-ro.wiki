@@ -110,6 +110,16 @@ The wiki is an overview only. The repository metadata files are the source of tr
 - Source: MDLPA reglementări tehnice + Monitorul Oficial reference.
 - Caveat: schema currently maps `metodologie` to `normativ`; full text not imported.
 
+### Normativ P 130-2025
+
+- Status in repo: metadata-only.
+- Topic: urmărirea comportării în exploatare a construcțiilor.
+- Repository file: `legi/normativ-p130-2025.md`
+- Metadata file: `metadata/acts/normativ-p130-2025.json`
+- Import log: `import-log/2026-06-28-normativ-p130-2025.md`
+- Source: MDLPA reglementări tehnice + Monitorul Oficial reference.
+- Caveat: metadata records an `effective_date` before `publication_date`, matching the MDLPA table; tracked for later verification if the official source is updated.
+
 ## Relationship graph
 
 The repository now supports relationship fields such as:

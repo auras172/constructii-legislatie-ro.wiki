@@ -105,6 +105,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - #51 — GitHub and MIT visual links on the public site.
 - #61 — Normativ P 118-2025 metadata entry.
 - #63 — Mc 001-2022 metadata entry.
+- #64 — Normativ P 130-2025 metadata entry.
 
 ## Current tracked acts
 
@@ -123,6 +124,7 @@ Metadata-only entries:
 
 - Normativ P 118-2025
 - Mc 001-2022
+- Normativ P 130-2025
 
 Important caveats:
 
