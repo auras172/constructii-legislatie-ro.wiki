@@ -13,6 +13,7 @@ Status: complete for MVP.
 - Initial official-source imports.
 - Import logs.
 - Validation scripts.
+- Machine-readable repository manifest.
 - Static website.
 - Site CI and Vercel deployment.
 
@@ -35,7 +36,7 @@ Done:
 - HG 300/2006 — full official-source text import for temporary/mobile construction sites.
 - Legea 481/2004 — full official-source text import for civil protection.
 - OUG 21/2004 — full official-source text import for emergency management.
-- P 118-2025 — metadata-only entry for fire safety construction norm.
+- P 118-1/2025 — metadata-only entry for fire safety construction norm.
 - P 130-2025 — metadata-only entry for in-use construction monitoring.
 - Mc 001-2022 — metadata-only entry for building energy performance calculation.
 
@@ -45,11 +46,12 @@ Next priority candidates:
 2. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
 3. Add automated checks for `OFFICIAL_TEXT_START` / `OFFICIAL_TEXT_END` and import-log presence.
 4. Improve site badges for `text complet` vs `metadata-only`.
-5. P 100-1/2013 — metadata-only entry for seismic design of new buildings.
-6. NP 007-2025 — metadata-only entry for reinforced concrete frame structures.
-7. NP 133-2022 Vol. I-III — metadata-only entries for water supply and sewerage systems.
-8. ISCIR prescriptions, metadata first.
-9. ANRE authorization references, metadata first.
+5. Keep `ocki-manifest.json` and generated reports synced after each import.
+6. P 100-1/2013 — metadata-only entry for seismic design of new buildings.
+7. NP 007-2025 — metadata-only entry for reinforced concrete frame structures.
+8. NP 133-2022 Vol. I-III — metadata-only entries for water supply and sewerage systems.
+9. ISCIR prescriptions, metadata first.
+10. ANRE authorization references, metadata first.
 
 Each full-text import should include an import log.
 
@@ -82,6 +84,12 @@ Goal: make the dataset safe for search and RAG.
 - Structured provenance.
 - Verified Excerpts vs Generated Output boundary documented in README.
 - Central `INDEX.md` status matrix added for humans and AI agents.
+- `ocki-manifest.json` added as a machine-readable entry point.
+- OCKI Repository Specification v1 added.
+- Knowledge Graph Specification added.
+- Relationship Type Specification added.
+- AI Contract v1 added.
+- Repository Bootstrap Template added for future legal/knowledge-base repositories.
 - MDLPA construction regulations backlog mapped for next metadata-only imports.
 - Clear no-legal-advice boundaries.
 - Redaction and copyright hygiene.

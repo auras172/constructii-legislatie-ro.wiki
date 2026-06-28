@@ -84,9 +84,23 @@ Metadata-only entries:
 ### Provenance and validation
 
 - `COPYRIGHT_NOTES.md`, `INDEX.md` (legislation status matrix for humans and AI agents).
-- Validation scripts: `validate-metadata.mjs`, `check-markdown-hygiene.mjs`, `check-metadata-parity.mjs`, `check-official-text-integrity.mjs`, `validate-citation-anchors.mjs`.
+- `ocki-manifest.json` added as the machine-readable repository entry point.
+- Manifest generator added and guarded so counts are derived from `acts[]` and validated before write.
+- Validation scripts: `validate-metadata.mjs`, `check-markdown-hygiene.mjs`, `check-metadata-parity.mjs`, `check-official-text-integrity.mjs`, `validate-citation-anchors.mjs`, `generate-manifest.mjs`.
 - Import logs for all 13 full-text acts and 3 metadata-only entries.
 - Anchor convention documented in `docs/anchor-convention.md`.
+- Metadata model documented.
+- README documents the Verified Excerpts vs Generated Output boundary for future search/RAG workflows.
+- Manifest validation added to CI.
+
+### OCKI and AI-native repository layer
+
+- OCKI Repository Specification v1 added.
+- Knowledge Graph Specification added.
+- Relationship Type Specification added.
+- AI Contract v1 added.
+- Repository Bootstrap Template added under `templates/repository-template/`.
+- Repository Manifest added with current counts: 16 acts total, 13 full-text, 3 metadata-only.
 
 ### Website
 
@@ -107,15 +121,24 @@ Metadata-only entries:
 - #75 — Citation engine: 799 `{#art-N}` anchors + citation index.
 - #76 / #77 / #79 — Changelog generator (HEAD fix for CI shallow checkouts).
 - #78 — Cross-reference auto-detector: 272 references, 42 resolved.
+- #81 — OCKI Repository Specification v1.
+- #85 — Knowledge Graph Specification.
+- #86 — Relationship Type Specification.
+- #87 — AI Contract v1.
+- #89 — Repository Manifest / machine-readable repo entry point.
+- #88 — Repository Bootstrap Template.
 
 ## Next practical steps
 
 1. Review `cross-references/relationships-diff.md` — verify suggested `related_acts` additions.
-2. Import **P 100-1/2013** metadata (Cod seismic clădiri noi — highest priority from backlog).
-3. Import **NP 007-2025** metadata (structuri cadre beton armat).
-4. Import **NP 133-2022 Vol. I-III** metadata (apă-canal).
-5. README badges auto-generated from health report (#78 in roadmap).
-6. Graph export: `graph.json` / `graph.mmd` from cross-reference data.
+2. Resolve HG 343/2017 article heading/count ambiguity.
+3. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
+4. Keep `ocki-manifest.json` and generated reports synced after each import.
+5. Import **P 100-1/2013** metadata (Cod seismic clădiri noi — highest priority from backlog).
+6. Import **NP 007-2025** metadata (structuri cadre beton armat).
+7. Import **NP 133-2022 Vol. I-III** metadata (apă-canal).
+8. README badges auto-generated from health report (#78 in roadmap).
+9. Graph export: `graph.json` / `graph.mmd` from cross-reference data.
 
 ## Guardrails
 

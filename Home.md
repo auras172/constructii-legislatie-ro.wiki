@@ -26,9 +26,11 @@ The project keeps construction-related Romanian legal references in a Git-friend
 - **Cross-reference graph** in `cross-references/` — 272 references auto-detected; 42 resolved to known slugs.
 - **Changelog** auto-generated from git history in `CHANGELOG.md` and `reports/changelog.json`.
 - **Repository health dashboard** in `reports/repository-health.md` — score 97.5/100.
+- **OCKI layer** — repository specification, knowledge graph specification, relationship specification, AI Contract, repository manifest, and bootstrap template are now in the repo.
+- **Machine-readable entry point** — `ocki-manifest.json` records 16 acts total, 13 full-text imports, and 3 metadata-only entries.
 - Metadata schema v2 with relationship fields between acts.
 - Import logs record source/provenance for all imports.
-- CI validates metadata, Markdown hygiene, metadata/frontmatter parity, official text integrity, citation anchors, and health report.
+- CI validates metadata, Markdown hygiene, metadata/frontmatter parity, official text integrity, citation anchors, manifest generation, and health report.
 
 ## Start here
 
