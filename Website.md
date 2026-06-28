@@ -19,6 +19,7 @@ Current site scope:
 - static search;
 - contributor guide;
 - about/disclaimer page.
+- visual GitHub links and MIT license link.
 
 ## Design constraints
 

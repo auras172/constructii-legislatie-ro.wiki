@@ -71,6 +71,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - Vercel configuration.
 - Vercel Web Analytics.
 - Site build workflow.
+- GitHub and MIT license visual links on the public site.
 
 ### Community and collaboration
 
@@ -101,6 +102,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - #47 — Legea 307/2006 full official-source import.
 - #48 — OUG 195/2005 full official-source import.
 - #50 — Verified Excerpts vs Generated Output README boundary.
+- #51 — GitHub and MIT visual links on the public site.
 
 ## Current tracked acts
 
