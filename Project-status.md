@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-06-27.
+Last updated: 2026-06-28.
 
 This page summarizes what has been completed so far in `constructii-legislatie-ro`.
 
@@ -34,10 +34,10 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - Legea 50/1991 imported as full official-source Markdown text.
 - Legea 10/1995 imported as full official-source Markdown text.
 - Legea 350/2001 imported as full official-source Markdown text from a 2016 Portal Legislativ snapshot.
-- Metadata-only entries added for:
-  - Ordin MDRAP 839/2009
+- Ordin MDRAP 839/2009 imported as full official-source Markdown text (ORDIN + NORMA combined; NORMA actualizată la 05.10.2022).
+- Metadata-only entry added for:
   - HG 343/2017
-- Import logs added for full-text imports.
+- Import logs added for all full-text imports.
 - Metadata schema expanded with v2 fields.
 - Relationship fields added:
   - `related_acts`
@@ -78,7 +78,6 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 
 ## Recent PR history
 
-- #1 — Initial positioning and MVP structure.
 - #2 — Legea 50/1991 metadata.
 - #3 — Official text reuse policy.
 - #4 — Legea 50/1991 full official-source import.
@@ -93,6 +92,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - #31 — Act relationship graph and four metadata-only acts.
 - #33 — Legea 10/1995 full official-source import.
 - #34 — Legea 350/2001 full official-source import.
+- #35 — Ordin MDRAP 839/2009 full official-source import.
 
 ## Current tracked acts
 
@@ -101,26 +101,28 @@ Full-text imports:
 - Legea 50/1991
 - Legea 10/1995
 - Legea 350/2001
+- Ordin MDRAP 839/2009
 
 Metadata-only:
 
-- Ordin MDRAP 839/2009
 - HG 343/2017
 
-Important caveat:
+Important caveats:
 
 - Legea 350/2001 was imported from the Portal Legislativ 2016 snapshot. The import log records that newer portal versions exist up to 2026. A follow-up should reconcile the repository text with the latest consolidated version.
+- Ordin MDRAP 839/2009 comprises two separate Portal Legislativ documents (ORDIN + NORMA) combined into one Markdown file. The NORMA is actualizată la 05.10.2022; amendments after that date are not reflected. Source: Portal Legislativ `/DetaliiDocument/156617` (ORDIN A) and `/DetaliiDocument/259096` (NORMA A).
 
 ## Next practical steps
 
 Recommended next PRs:
 
-1. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
-2. Import Ordin MDRAP 839/2009 with provenance.
-3. Add repository Open Graph image after final approval.
-4. Add GitHub issues for non-technical contributors and `good first issue` tasks.
-5. Add automated checks for `OFFICIAL_TEXT_START` / `OFFICIAL_TEXT_END` and import-log presence.
-6. Improve site badges for `text complet` vs `metadata-only`.
+1. Import HG 343/2017 with provenance.
+2. Enforce canonical PR Evidence Footer in PR template.
+3. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
+4. Add repository Open Graph image after final approval.
+5. Add GitHub issues for non-technical contributors and `good first issue` tasks.
+6. Add automated checks for `OFFICIAL_TEXT_START` / `OFFICIAL_TEXT_END` and import-log presence.
+7. Improve site badges for `text complet` vs `metadata-only`.
 
 ## Guardrails
 

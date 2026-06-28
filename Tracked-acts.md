@@ -33,14 +33,20 @@ The wiki is an overview only. The repository metadata files are the source of tr
 - Source: Portal Legislativ / legislatie.just.ro.
 - Caveat: imported snapshot is from 2016; newer Portal Legislativ versions exist up to 2026 and should be reconciled in a follow-up.
 
+### Ordin MDRAP 839/2009
+
+- Status in repo: full official-source text imported.
+- Topic: construction authorization methodology (Norme metodologice de aplicare a Legii nr. 50/1991).
+- Repository file: `legi/ordin-839-2009.md`
+- Metadata file: `metadata/acts/ordin-839-2009.json`
+- Import log: `import-log/2026-06-27-ordin-839-2009.md`
+- Source: Portal Legislativ / legislatie.just.ro.
+- Structure: two separate Portal Legislativ documents combined — ORDIN (3 articles) and NORMA METODOLOGICĂ (82 articles), totaling 85 articles.
+- Caveat: the NORMA is actualizată la 05.10.2022; amendments after that date are not reflected. ORDIN (A): `/DetaliiDocument/156617`. NORMA (A): `/DetaliiDocument/259096`.
+
 ## Metadata-only entries
 
 These entries are tracked as metadata and source references only. They do not yet contain full legal text in the repository.
-
-### Ordin MDRAP 839/2009
-
-- Topic: construction authorization methodology.
-- Repository status: metadata-only.
 
 ### HG 343/2017
 

@@ -25,14 +25,14 @@ Done:
 - Legea 50/1991 — full official-source text import.
 - Legea 10/1995 — full official-source text import.
 - Legea 350/2001 — full official-source text import from a 2016 Portal Legislativ snapshot; latest-version reconciliation remains open.
-- Ordin MDRAP 839/2009 — metadata-only.
+- Ordin MDRAP 839/2009 — full official-source text import (ORDIN + NORMA combined; NORMA actualizată la 05.10.2022).
 - HG 343/2017 — metadata-only.
 
 Next priority candidates:
 
-1. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
-2. Ordin MDRAP 839/2009 full-text import.
-3. HG 343/2017 full-text import.
+1. HG 343/2017 full-text import.
+2. Enforce canonical PR Evidence Footer in PR template.
+3. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
 4. P118 references, subject to rights/source review.
 5. ISCIR prescriptions, metadata first.
 6. ANRE authorization references, metadata first.
