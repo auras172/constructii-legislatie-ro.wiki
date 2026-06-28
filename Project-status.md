@@ -127,6 +127,8 @@ Metadata-only entries:
 - #87 — AI Contract v1.
 - #89 — Repository Manifest / machine-readable repo entry point.
 - #88 — Repository Bootstrap Template.
+- #90 — Fix stale INDEX.md anchor note (anchors present since PR #75).
+- #91 — OCKI README rewrite, repository Open Graph image, health report refresh.
 
 ## Next practical steps
 
