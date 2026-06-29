@@ -4,7 +4,7 @@ This page lists all construction-related acts tracked by the repository.
 
 The wiki is an overview only. The repository metadata files (`metadata/acts/*.json`) are the source of truth for machine-readable fields. The `INDEX.md` at the repo root is the canonical status matrix.
 
-**Summary: 16 acts — 13 full-text + 3 metadata-only · 799 article anchors**
+**Summary: 19 acts — 13 full-text + 6 metadata-only · 799 article anchors**
 
 ## Full-text imports
 
@@ -169,6 +169,41 @@ The wiki is an overview only. The repository metadata files (`metadata/acts/*.js
 - Import log: `import-log/2026-06-28-normativ-p130-2025.md`
 - Source: MDLPA + Monitorul Oficial nr. 568/2025
 - Caveat: `effective_date` (2025-05-18) is before `publication_date` (2025-06-19) — matching MDLPA table; tracked in issue #73 for verification.
+
+### Normativ P 100-1/2013
+
+- Status: metadata-only
+- Domain: proiectare seismică pentru clădiri noi (Cod de proiectare seismică)
+- Repository file: `legi/normativ-p100-1-2013.md`
+- Metadata file: `metadata/acts/normativ-p100-1-2013.json`
+- Import log: `import-log/2026-06-29-normativ-p100-1-2013.md`
+- Source: MDLPA reglementare1 — O.M.D.R.A.P. nr. 2.465/08.08.2013; M.Of. nr. 558 bis/03.09.2013; completare O.M.D.R.A.P. nr. 2.956/18.11.2019
+- Înlocuiește: P 100-1/2006
+
+### Normativ NP 133-2022
+
+- Status: metadata-only (3 volume, text integral neimportat)
+- Domain: alimentare cu apă și canalizare ale localităților
+- Repository file: `legi/normativ-np133-2022.md`
+- Metadata file: `metadata/acts/normativ-np133-2022.json`
+- Import log: `import-log/2026-06-29-normativ-np133-2022.md`
+- Source: MDLPA reglementare13
+- Volume structure:
+  - Vol. I — Sisteme de alimentare cu apă: O.M.D.L.P.A. nr. 15/05.01.2023; M.Of. nr. 43 și 43bis/16.01.2023; intrat în vigoare 15.02.2023
+  - Vol. II — Sisteme de canalizare: O.M.D.L.P.A. nr. 14/05.01.2023; M.Of. nr. 41 și 41bis/13.01.2023; intrat în vigoare 12.02.2023
+  - Vol. III — Structuri hidroedilitare din beton armat și beton precomprimat: O.M.D.L.P.A. nr. 19/05.01.2023; M.Of. nr. 44 și 44bis/16.01.2023
+- Abrogă: NP 133-2013
+
+### Normativ NP 007-2025
+
+- Status: metadata-only
+- Domain: proiectare structuri în cadre din beton armat
+- Repository file: `legi/normativ-np007-2025.md`
+- Metadata file: `metadata/acts/normativ-np007-2025.json`
+- Import log: `import-log/2026-06-29-normativ-np007-2025.md`
+- Source: MDLPA reglementare4 — O.M.D.L.P.A. nr. 880/23.06.2025; M.Of. nr. 630 și 630bis/04.07.2025
+- Intrat în vigoare: 01.01.2026 (deja în vigoare la 2026-06-29)
+- Abrogă: NP 007-1997
 
 ## Citation anchors
 
