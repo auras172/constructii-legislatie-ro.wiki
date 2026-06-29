@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-06-28.
+Last updated: 2026-06-29.
 
 This page summarizes what has been completed so far in `constructii-legislatie-ro`.
 
@@ -26,7 +26,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - PROMPTS.md for reusable AI-assisted contribution prompts.
 - PR template with mandatory 6-field Evidence Footer.
 
-### Official text and metadata (16 acts)
+### Official text and metadata (17 acts)
 
 Full-text imports:
 
@@ -51,6 +51,7 @@ Metadata-only entries:
 - Normativ P 118-1/2025 (securitate incendiu — 698 pag., metadata only)
 - Mc 001-2022 (performanță energetică clădiri / nZEB)
 - Normativ P 130-2025 (urmărire comportare exploatare)
+- Normativ P 100-1/2013 (Cod de proiectare seismică — clădiri noi)
 
 ### Citation engine
 
@@ -100,7 +101,7 @@ Metadata-only entries:
 - Relationship Type Specification added.
 - AI Contract v1 added.
 - Repository Bootstrap Template added under `templates/repository-template/`.
-- Repository Manifest added with current counts: 16 acts total, 13 full-text, 3 metadata-only.
+- Repository Manifest added with current counts: 17 acts total, 13 full-text, 4 metadata-only.
 
 ### Website
 
@@ -131,6 +132,7 @@ Metadata-only entries:
 - #91 — OCKI README rewrite, repository Open Graph image, health report refresh.
 - #92 — Resolve HG 343/2017 article heading/count ambiguity (Closes #45).
 - #93 — Document P 130-2025 effective_date anomaly as official-source anomaly (Closes #73).
+- #94 — Metadata-only entry: Normativ P 100-1/2013 (Cod de proiectare seismică).
 
 ## Next practical steps
 
@@ -138,8 +140,7 @@ Metadata-only entries:
 2. Resolve HG 343/2017 article heading/count ambiguity.
 3. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
 4. Keep `ocki-manifest.json` and generated reports synced after each import.
-5. Import **P 100-1/2013** metadata (Cod seismic clădiri noi — highest priority from backlog).
-6. Import **NP 007-2025** metadata (structuri cadre beton armat).
+5. Import **NP 007-2025** metadata (structuri cadre beton armat).
 7. Import **NP 133-2022 Vol. I-III** metadata (apă-canal).
 8. README badges auto-generated from health report (#78 in roadmap).
 9. Graph export: `graph.json` / `graph.mmd` from cross-reference data.
