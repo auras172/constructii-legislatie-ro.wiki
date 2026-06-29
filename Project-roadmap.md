@@ -64,6 +64,7 @@ Goal: make the repository useful as a knowledge graph.
 - Amending acts — schema support added.
 - Stable anchor conventions.
 - Provenance per relationship.
+- Graph review complete as of PR #104: 19 nodes, 43 confirmed edges, 0 needs_review edges.
 
 ## Phase 3 — Public browsing
 

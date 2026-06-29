@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-06-29 (updated after PR #95 and #97).
+Last updated: 2026-06-29 (updated after PR #104).
 
 This page summarizes what has been completed so far in `constructii-legislatie-ro`.
 
@@ -70,7 +70,7 @@ Metadata-only entries:
 - **42 resolved** to known slugs in the repo; 230 point to acts not yet imported.
 - Top cited: `lege-50-1991` (16×), `lege-10-1995` (8×), `lege-350-2001` (6×).
 - Output: `cross-references/relationships-auto.json` (aggregated) + `cross-references/relationships-diff.md` (diff vs existing `related_acts`).
-- Human review required before any metadata update.
+- Relationship graph review completed in PR #101 and PR #104: `graph/graph.json` now has **19 nodes, 43 confirmed edges, 0 needs_review edges**.
 
 ### Changelog
 
@@ -137,10 +137,11 @@ Metadata-only entries:
 - #94 — Metadata-only entry: Normativ P 100-1/2013 (Cod de proiectare seismică).
 - #95 — Metadata-only: NP 133-2022 (alimentare apă și canalizare, 3 volume).
 - #97 — Metadata-only: NP 007-2025 (cod proiectare structuri beton armat cadre; în vigoare 01.01.2026).
+- #101 / #104 — Promote reviewed graph edges; graph now fully reviewed (43 confirmed, 0 needs_review).
 
 ## Next practical steps
 
-1. Review `cross-references/relationships-diff.md` — verify suggested `related_acts` additions.
+1. Keep graph exports synced after metadata relationship changes.
 2. Resolve HG 343/2017 article heading/count ambiguity.
 3. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
 4. Keep `ocki-manifest.json` and generated reports synced after each import.
