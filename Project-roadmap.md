@@ -39,6 +39,9 @@ Done:
 - P 118-1/2025 — metadata-only entry for fire safety construction norm.
 - P 130-2025 — metadata-only entry for in-use construction monitoring.
 - Mc 001-2022 — metadata-only entry for building energy performance calculation.
+- ANRE Track A — Ordin 66/2023 and Ordin 65/2024 metadata-only entries.
+- ANRE Track B — Ordin 59/2013 readiness document and metadata-only entry.
+- ISCIR starter coverage — PT A1-2010, PT R2-2010, PT CR4-2009, PT CR8-2009 metadata-only entries.
 
 Next priority candidates:
 
@@ -47,11 +50,11 @@ Next priority candidates:
 3. Add automated checks for `OFFICIAL_TEXT_START` / `OFFICIAL_TEXT_END` and import-log presence.
 4. Improve site badges for `text complet` vs `metadata-only`.
 5. Keep `ocki-manifest.json` and generated reports synced after each import.
-6. P 100-1/2013 — metadata-only entry for seismic design of new buildings.
-7. NP 007-2025 — metadata-only entry for reinforced concrete frame structures.
-8. NP 133-2022 Vol. I-III — metadata-only entries for water supply and sewerage systems.
-9. ISCIR prescriptions, metadata first.
-10. ANRE authorization references, metadata first.
+6. P 100-1/2013 — DONE.
+7. NP 007-2025 — DONE.
+8. NP 133-2022 Vol. I-III — DONE.
+9. ISCIR starter prescriptions — DONE for PT A1/PT R2/PT CR4/PT CR8; continue with Legea 64/2008 and remaining prescriptions.
+10. ANRE authorization/racordare — DONE for Ordin 66/2023, Ordin 65/2024, Ordin 59/2013; continue only with source-backed amendments.
 
 Each full-text import should include an import log.
 
@@ -64,7 +67,7 @@ Goal: make the repository useful as a knowledge graph.
 - Amending acts — schema support added.
 - Stable anchor conventions.
 - Provenance per relationship.
-- Graph review complete as of PR #104: 19 nodes, 43 confirmed edges, 0 needs_review edges.
+- Graph review complete as of PR #104; current generated graph after subsequent imports: 33 nodes, 55 confirmed edges, 0 needs_review edges.
 
 ## Phase 3 — Public browsing
 

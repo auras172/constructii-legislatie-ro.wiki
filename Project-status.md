@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-06-29 (updated after PR #104).
+Last updated: 2026-06-30 (updated after PR #130).
 
 This page summarizes what has been completed so far in `constructii-legislatie-ro`.
 
@@ -26,7 +26,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - PROMPTS.md for reusable AI-assisted contribution prompts.
 - PR template with mandatory 6-field Evidence Footer.
 
-### Official text and metadata (19 acts)
+### Official text and metadata (33 acts)
 
 Full-text imports:
 
@@ -54,6 +54,15 @@ Metadata-only entries:
 - Normativ P 100-1/2013 (Cod de proiectare seismică — clădiri noi)
 - NP 133-2022 (alimentare apă și canalizare, 3 volume — Vol. I–III; în vigoare feb. 2023)
 - NP 007-2025 (cod proiectare structuri beton armat cadre; în vigoare 01.01.2026)
+- P 100-3/2019 (evaluarea seismică a clădirilor existente)
+- I 9-2022 (instalații sanitare)
+- NP 005-2022 (construcții din lemn)
+- I 7-2011 (instalații electrice)
+- NP 051-2012 (accesibilitate)
+- CR 2-1-1.1/2022 (beton)
+- NP 015-2022 (spitale)
+- ISCIR PT A1-2010, PT R2-2010, PT CR4-2009, PT CR8-2009
+- ANRE Ordin 66/2023, Ordin 59/2013, Ordin 65/2024
 
 ### Citation engine
 
@@ -70,7 +79,8 @@ Metadata-only entries:
 - **42 resolved** to known slugs in the repo; 230 point to acts not yet imported.
 - Top cited: `lege-50-1991` (16×), `lege-10-1995` (8×), `lege-350-2001` (6×).
 - Output: `cross-references/relationships-auto.json` (aggregated) + `cross-references/relationships-diff.md` (diff vs existing `related_acts`).
-- Relationship graph review completed in PR #101 and PR #104: `graph/graph.json` now has **19 nodes, 43 confirmed edges, 0 needs_review edges**.
+- Relationship graph review completed in PR #101 and PR #104; subsequent metadata imports keep `graph/graph.json` current.
+- Current graph snapshot after PR #130: **33 nodes, 55 confirmed edges, 0 needs_review edges**.
 
 ### Changelog
 
@@ -81,7 +91,7 @@ Metadata-only entries:
 ### Repository health dashboard
 
 - `scripts/repository-health-report.mjs` generates `reports/repository-health.md` and `reports/repository-health.json`.
-- **Health score: 97.5 / 100**, 0 warnings.
+- **Health score: 97.4 / 100**, 0 warnings.
 - Covers: coverage matrix, statistics, import-log presence, parity checks.
 
 ### Provenance and validation
@@ -90,7 +100,7 @@ Metadata-only entries:
 - `ocki-manifest.json` added as the machine-readable repository entry point.
 - Manifest generator added and guarded so counts are derived from `acts[]` and validated before write.
 - Validation scripts: `validate-metadata.mjs`, `check-markdown-hygiene.mjs`, `check-metadata-parity.mjs`, `check-official-text-integrity.mjs`, `validate-citation-anchors.mjs`, `generate-manifest.mjs`.
-- Import logs for all 13 full-text acts and 3 metadata-only entries.
+- Import logs for all 13 full-text acts and 20 metadata-only entries.
 - Anchor convention documented in `docs/anchor-convention.md`.
 - Metadata model documented.
 - README documents the Verified Excerpts vs Generated Output boundary for future search/RAG workflows.
@@ -103,7 +113,7 @@ Metadata-only entries:
 - Relationship Type Specification added.
 - AI Contract v1 added.
 - Repository Bootstrap Template added under `templates/repository-template/`.
-- Repository Manifest added with current counts: 19 acts total, 13 full-text, 6 metadata-only.
+- Repository Manifest added with current counts: 33 acts total, 13 full-text, 20 metadata-only.
 
 ### Website
 
@@ -138,6 +148,11 @@ Metadata-only entries:
 - #95 — Metadata-only: NP 133-2022 (alimentare apă și canalizare, 3 volume).
 - #97 — Metadata-only: NP 007-2025 (cod proiectare structuri beton armat cadre; în vigoare 01.01.2026).
 - #101 / #104 — Promote reviewed graph edges; graph now fully reviewed (43 confirmed, 0 needs_review).
+- #126 — Metadata-only: Ordin ANRE 66/2023 (autorizare electricieni).
+- #127 — Readiness report: ANRE Track B / Ordin 59/2013 racordare.
+- #128 — Metadata-only: Ordin ANRE 59/2013 (racordare utilizatori la rețele electrice).
+- #129 — Metadata-only: Ordin ANRE 65/2024 amendment to Ordin 66/2023.
+- #130 — Editorial hygiene: normalize Ordin ANRE 65/2024 diacritics.
 
 ## Next practical steps
 

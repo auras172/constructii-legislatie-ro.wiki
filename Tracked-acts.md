@@ -4,7 +4,7 @@ This page lists all construction-related acts tracked by the repository.
 
 The wiki is an overview only. The repository metadata files (`metadata/acts/*.json`) are the source of truth for machine-readable fields. The `INDEX.md` at the repo root is the canonical status matrix.
 
-**Summary: 19 acts — 13 full-text + 6 metadata-only · 799 article anchors**
+**Summary: 33 acts — 13 full-text + 20 metadata-only · 799 article anchors**
 
 ## Full-text imports
 
@@ -205,6 +205,28 @@ The wiki is an overview only. The repository metadata files (`metadata/acts/*.js
 - Intrat în vigoare: 01.01.2026 (deja în vigoare la 2026-06-29)
 - Abrogă: NP 007-1997
 
+### ANRE — autorizare și racordare
+
+- Status: metadata-only
+- Domain: `anre`
+- Current tracked ANRE acts:
+  - `ordin-anre-66-2023` — autorizarea electricienilor, verificatorilor de proiecte și experților tehnici în domeniul instalațiilor electrice tehnologice
+  - `ordin-anre-65-2024` — amendament metadata-only la Ordinul ANRE 66/2023
+  - `ordin-anre-59-2013` — racordarea utilizatorilor la rețelele electrice de interes public
+- Readiness documentation: `docs/anre-racordare-track-b-readiness.md`
+- Caveat: ANRE entries are metadata-only; full legal text is not imported.
+
+### ISCIR — prescripții tehnice
+
+- Status: metadata-only
+- Domain: `iscir`
+- Current tracked ISCIR entries:
+  - `normativ-pt-a1-2010`
+  - `normativ-pt-r2-2010`
+  - `normativ-pt-cr4-2009`
+  - `normativ-pt-cr8-2009`
+- Caveat: entries are tracked with official source/provenance; full technical text is not imported.
+
 ## Citation anchors
 
 Every full-text act has canonical `{#art-N}` anchors on article headings within the official text block. Example deep links:
@@ -220,6 +242,8 @@ The citation index is at `citations/citation-index.json` — 799 anchors across 
 ## Cross-reference graph
 
 Auto-detected references between acts are in `cross-references/`. Use `relationships-diff.md` to see which `related_acts` fields in metadata may need updating.
+
+Current graph snapshot after PR #130: 33 nodes, 55 confirmed edges, 0 needs_review edges.
 
 ## Import policy
 
