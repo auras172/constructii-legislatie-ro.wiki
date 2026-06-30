@@ -4,7 +4,7 @@ This page lists all construction-related acts tracked by the repository.
 
 The wiki is an overview only. The repository metadata files (`metadata/acts/*.json`) are the source of truth for machine-readable fields. The `INDEX.md` at the repo root is the canonical status matrix.
 
-**Summary: 33 acts — 13 full-text + 20 metadata-only · 799 article anchors**
+**Summary: 36 acts — 13 full-text + 23 metadata-only · 799 article anchors**
 
 ## Full-text imports
 
@@ -225,7 +225,10 @@ The wiki is an overview only. The repository metadata files (`metadata/acts/*.js
   - `normativ-pt-r2-2010`
   - `normativ-pt-cr4-2009`
   - `normativ-pt-cr8-2009`
+  - `normativ-pt-c1-2010`
+  - `normativ-pt-c4-2010`
 - Caveat: entries are tracked with official source/provenance; full technical text is not imported.
+- PT C1/PT C4 are from the official ISCIR / Monitorul Oficial combined PDF package for Ordin 663/2010.
 
 ## Citation anchors
 
@@ -243,7 +246,7 @@ The citation index is at `citations/citation-index.json` — 799 anchors across 
 
 Auto-detected references between acts are in `cross-references/`. Use `relationships-diff.md` to see which `related_acts` fields in metadata may need updating.
 
-Current graph snapshot after PR #130: 33 nodes, 55 confirmed edges, 0 needs_review edges.
+Current graph snapshot after PR #135: 36 nodes, 59 confirmed edges, 0 needs_review edges.
 
 ## Import policy
 

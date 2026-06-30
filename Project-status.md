@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-06-30 (updated after PR #130).
+Last updated: 2026-07-01 (updated after PR #135).
 
 This page summarizes what has been completed so far in `constructii-legislatie-ro`.
 
@@ -26,7 +26,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - PROMPTS.md for reusable AI-assisted contribution prompts.
 - PR template with mandatory 6-field Evidence Footer.
 
-### Official text and metadata (33 acts)
+### Official text and metadata (36 acts)
 
 Full-text imports:
 
@@ -61,7 +61,7 @@ Metadata-only entries:
 - NP 051-2012 (accesibilitate)
 - CR 2-1-1.1/2022 (beton)
 - NP 015-2022 (spitale)
-- ISCIR PT A1-2010, PT R2-2010, PT CR4-2009, PT CR8-2009
+- ISCIR PT A1-2010, PT R2-2010, PT CR4-2009, PT CR8-2009, PT C1-2010, PT C4-2010
 - ANRE Ordin 66/2023, Ordin 59/2013, Ordin 65/2024
 
 ### Citation engine
@@ -80,7 +80,7 @@ Metadata-only entries:
 - Top cited: `lege-50-1991` (16×), `lege-10-1995` (8×), `lege-350-2001` (6×).
 - Output: `cross-references/relationships-auto.json` (aggregated) + `cross-references/relationships-diff.md` (diff vs existing `related_acts`).
 - Relationship graph review completed in PR #101 and PR #104; subsequent metadata imports keep `graph/graph.json` current.
-- Current graph snapshot after PR #130: **33 nodes, 55 confirmed edges, 0 needs_review edges**.
+- Current graph snapshot after PR #135: **36 nodes, 59 confirmed edges, 0 needs_review edges**.
 
 ### Changelog
 
@@ -91,7 +91,8 @@ Metadata-only entries:
 ### Repository health dashboard
 
 - `scripts/repository-health-report.mjs` generates `reports/repository-health.md` and `reports/repository-health.json`.
-- **Health score: 97.4 / 100**, 0 warnings.
+- **Health score: 98.1 / 100**.
+- Current warnings are provenance/relationship hygiene warnings for metadata-only entries, not validation failures.
 - Covers: coverage matrix, statistics, import-log presence, parity checks.
 
 ### Provenance and validation
@@ -100,7 +101,7 @@ Metadata-only entries:
 - `ocki-manifest.json` added as the machine-readable repository entry point.
 - Manifest generator added and guarded so counts are derived from `acts[]` and validated before write.
 - Validation scripts: `validate-metadata.mjs`, `check-markdown-hygiene.mjs`, `check-metadata-parity.mjs`, `check-official-text-integrity.mjs`, `validate-citation-anchors.mjs`, `generate-manifest.mjs`.
-- Import logs for all 13 full-text acts and 20 metadata-only entries.
+- Import logs for all 13 full-text acts and 22 of 23 metadata-only entries.
 - Anchor convention documented in `docs/anchor-convention.md`.
 - Metadata model documented.
 - README documents the Verified Excerpts vs Generated Output boundary for future search/RAG workflows.
@@ -113,7 +114,7 @@ Metadata-only entries:
 - Relationship Type Specification added.
 - AI Contract v1 added.
 - Repository Bootstrap Template added under `templates/repository-template/`.
-- Repository Manifest added with current counts: 33 acts total, 13 full-text, 20 metadata-only.
+- Repository Manifest added with current counts: 36 acts total, 13 full-text, 23 metadata-only.
 
 ### Website
 
@@ -153,17 +154,20 @@ Metadata-only entries:
 - #128 — Metadata-only: Ordin ANRE 59/2013 (racordare utilizatori la rețele electrice).
 - #129 — Metadata-only: Ordin ANRE 65/2024 amendment to Ordin 66/2023.
 - #130 — Editorial hygiene: normalize Ordin ANRE 65/2024 diacritics.
+- #131 — Metadata-only: Legea 64/2008 as ISCIR legal basis.
+- #133 — Documentation-only: ANRE Track B readiness follow-up.
+- #134 — Metadata-only: ISCIR PT C 1-2010 (cazane, supraîncălzitoare, economizoare independente).
+- #135 — Metadata-only: ISCIR PT C 4-2010 (recipiente metalice stabile sub presiune).
 
 ## Next practical steps
 
-1. Keep graph exports synced after metadata relationship changes.
-2. Resolve HG 343/2017 article heading/count ambiguity.
+1. Continue ISCIR package imports from Ordin 663/2010: PT C6, PT C7, PT C8, PT C9, PT C10, one PR at a time.
+2. Keep graph exports synced after metadata relationship changes.
 3. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
 4. Keep `ocki-manifest.json` and generated reports synced after each import.
-5. ~~Import **NP 007-2025** metadata (structuri cadre beton armat).~~ DONE — PR #97
-7. ~~Import **NP 133-2022 Vol. I-III** metadata (apă-canal).~~ DONE — PR #95
-8. README badges auto-generated from health report (#78 in roadmap).
-9. Graph export: `graph.json` / `graph.mmd` from cross-reference data.
+5. Resolve remaining provenance warning for P 118-1/2025 import-log naming/status.
+6. Improve site badges for `text complet` vs `metadata-only`.
+7. Create good first issues for non-technical contributors.
 
 ## Guardrails
 
