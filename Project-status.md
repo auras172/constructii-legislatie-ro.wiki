@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-07-01 (updated after PR #135).
+Last updated: 2026-07-01 (updated after PR #138).
 
 This page summarizes what has been completed so far in `constructii-legislatie-ro`.
 
@@ -26,7 +26,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - PROMPTS.md for reusable AI-assisted contribution prompts.
 - PR template with mandatory 6-field Evidence Footer.
 
-### Official text and metadata (36 acts)
+### Official text and metadata (37 acts)
 
 Full-text imports:
 
@@ -60,6 +60,7 @@ Metadata-only entries:
 - I 7-2011 (instalații electrice)
 - NP 051-2012 (accesibilitate)
 - CR 2-1-1.1/2022 (beton)
+- CR 6-2013 (structuri din zidărie)
 - NP 015-2022 (spitale)
 - ISCIR PT A1-2010, PT R2-2010, PT CR4-2009, PT CR8-2009, PT C1-2010, PT C4-2010
 - ANRE Ordin 66/2023, Ordin 59/2013, Ordin 65/2024
@@ -80,7 +81,7 @@ Metadata-only entries:
 - Top cited: `lege-50-1991` (16×), `lege-10-1995` (8×), `lege-350-2001` (6×).
 - Output: `cross-references/relationships-auto.json` (aggregated) + `cross-references/relationships-diff.md` (diff vs existing `related_acts`).
 - Relationship graph review completed in PR #101 and PR #104; subsequent metadata imports keep `graph/graph.json` current.
-- Current graph snapshot after PR #135: **36 nodes, 59 confirmed edges, 0 needs_review edges**.
+- Current graph snapshot after PR #138: **37 nodes, 61 confirmed edges, 0 needs_review edges**.
 
 ### Changelog
 
@@ -114,7 +115,7 @@ Metadata-only entries:
 - Relationship Type Specification added.
 - AI Contract v1 added.
 - Repository Bootstrap Template added under `templates/repository-template/`.
-- Repository Manifest added with current counts: 36 acts total, 13 full-text, 23 metadata-only.
+- Repository Manifest added with current counts: 37 acts total, 13 full-text, 24 metadata-only.
 
 ### Website
 
@@ -158,16 +159,17 @@ Metadata-only entries:
 - #133 — Documentation-only: ANRE Track B readiness follow-up.
 - #134 — Metadata-only: ISCIR PT C 1-2010 (cazane, supraîncălzitoare, economizoare independente).
 - #135 — Metadata-only: ISCIR PT C 4-2010 (recipiente metalice stabile sub presiune).
+- #138 — Metadata-only: CR 6-2013 (cod de proiectare pentru structuri din zidărie).
 
 ## Next practical steps
 
-1. Continue ISCIR package imports from Ordin 663/2010: PT C6, PT C7, PT C8, PT C9, PT C10, one PR at a time.
-2. Keep graph exports synced after metadata relationship changes.
-3. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
-4. Keep `ocki-manifest.json` and generated reports synced after each import.
-5. Resolve remaining provenance warning for P 118-1/2025 import-log naming/status.
-6. Improve site badges for `text complet` vs `metadata-only`.
-7. Create good first issues for non-technical contributors.
+1. Continue structural/fire-safety imports: P 118/2-2013, P 118/3-2015, NE 012-1/2007, NE 012-2/2010.
+2. Continue ISCIR package imports from Ordin 663/2010: PT C6, PT C7, PT C8, PT C9, PT C10, one PR at a time.
+3. Keep graph exports synced after metadata relationship changes.
+4. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
+5. Keep `ocki-manifest.json` and generated reports synced after each import.
+6. Resolve remaining provenance warning for P 118-1/2025 import-log naming/status.
+7. Improve site badges for `text complet` vs `metadata-only`.
 
 ## Guardrails
 

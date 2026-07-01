@@ -4,7 +4,7 @@ This page lists all construction-related acts tracked by the repository.
 
 The wiki is an overview only. The repository metadata files (`metadata/acts/*.json`) are the source of truth for machine-readable fields. The `INDEX.md` at the repo root is the canonical status matrix.
 
-**Summary: 36 acts — 13 full-text + 23 metadata-only · 799 article anchors**
+**Summary: 37 acts — 13 full-text + 24 metadata-only · 799 article anchors**
 
 ## Full-text imports
 
@@ -205,6 +205,16 @@ The wiki is an overview only. The repository metadata files (`metadata/acts/*.js
 - Intrat în vigoare: 01.01.2026 (deja în vigoare la 2026-06-29)
 - Abrogă: NP 007-1997
 
+### Normativ CR 6-2013
+
+- Status: metadata-only
+- Domain: proiectare structurală / structuri din zidărie
+- Repository file: `legi/normativ-cr6-2013.md`
+- Metadata file: `metadata/acts/normativ-cr6-2013.json`
+- Import log: `import-log/2026-07-01-normativ-cr6-2013.md`
+- Source: MDLPA reglementare5 — O.M.D.R.A.P. nr. 2.464/08.08.2013; M.Of. nr. 582 bis/13.09.2013
+- Caveat: `effective_date` is omitted because no explicit effective date was found in the official MDLPA page/PDF.
+
 ### ANRE — autorizare și racordare
 
 - Status: metadata-only
@@ -246,7 +256,7 @@ The citation index is at `citations/citation-index.json` — 799 anchors across 
 
 Auto-detected references between acts are in `cross-references/`. Use `relationships-diff.md` to see which `related_acts` fields in metadata may need updating.
 
-Current graph snapshot after PR #135: 36 nodes, 59 confirmed edges, 0 needs_review edges.
+Current graph snapshot after PR #138: 37 nodes, 61 confirmed edges, 0 needs_review edges.
 
 ## Import policy
 
