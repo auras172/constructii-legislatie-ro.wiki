@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-07-01 (updated after PR #138).
+Last updated: 2026-07-01 (updated after PR #139).
 
 This page summarizes what has been completed so far in `constructii-legislatie-ro`.
 
@@ -26,7 +26,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - PROMPTS.md for reusable AI-assisted contribution prompts.
 - PR template with mandatory 6-field Evidence Footer.
 
-### Official text and metadata (37 acts)
+### Official text and metadata (38 acts)
 
 Full-text imports:
 
@@ -49,6 +49,7 @@ Full-text imports:
 Metadata-only entries:
 
 - Normativ P 118-1/2025 (securitate incendiu — 698 pag., metadata only)
+- Normativ P 118/2-2013 (instalații de stingere incendiu, metadata only)
 - Mc 001-2022 (performanță energetică clădiri / nZEB)
 - Normativ P 130-2025 (urmărire comportare exploatare)
 - Normativ P 100-1/2013 (Cod de proiectare seismică — clădiri noi)
@@ -81,7 +82,7 @@ Metadata-only entries:
 - Top cited: `lege-50-1991` (16×), `lege-10-1995` (8×), `lege-350-2001` (6×).
 - Output: `cross-references/relationships-auto.json` (aggregated) + `cross-references/relationships-diff.md` (diff vs existing `related_acts`).
 - Relationship graph review completed in PR #101 and PR #104; subsequent metadata imports keep `graph/graph.json` current.
-- Current graph snapshot after PR #138: **37 nodes, 61 confirmed edges, 0 needs_review edges**.
+- Current graph snapshot after PR #139: **38 nodes, 61 confirmed edges, 0 needs_review edges**.
 
 ### Changelog
 
@@ -92,7 +93,7 @@ Metadata-only entries:
 ### Repository health dashboard
 
 - `scripts/repository-health-report.mjs` generates `reports/repository-health.md` and `reports/repository-health.json`.
-- **Health score: 98.1 / 100**.
+- **Health score: 97.8 / 100**.
 - Current warnings are provenance/relationship hygiene warnings for metadata-only entries, not validation failures.
 - Covers: coverage matrix, statistics, import-log presence, parity checks.
 
@@ -102,7 +103,7 @@ Metadata-only entries:
 - `ocki-manifest.json` added as the machine-readable repository entry point.
 - Manifest generator added and guarded so counts are derived from `acts[]` and validated before write.
 - Validation scripts: `validate-metadata.mjs`, `check-markdown-hygiene.mjs`, `check-metadata-parity.mjs`, `check-official-text-integrity.mjs`, `validate-citation-anchors.mjs`, `generate-manifest.mjs`.
-- Import logs for all 13 full-text acts and 22 of 23 metadata-only entries.
+- Import logs for all 13 full-text acts and 24 of 25 metadata-only entries.
 - Anchor convention documented in `docs/anchor-convention.md`.
 - Metadata model documented.
 - README documents the Verified Excerpts vs Generated Output boundary for future search/RAG workflows.
@@ -115,7 +116,7 @@ Metadata-only entries:
 - Relationship Type Specification added.
 - AI Contract v1 added.
 - Repository Bootstrap Template added under `templates/repository-template/`.
-- Repository Manifest added with current counts: 37 acts total, 13 full-text, 24 metadata-only.
+- Repository Manifest added with current counts: 38 acts total, 13 full-text, 25 metadata-only.
 
 ### Website
 
@@ -160,10 +161,11 @@ Metadata-only entries:
 - #134 — Metadata-only: ISCIR PT C 1-2010 (cazane, supraîncălzitoare, economizoare independente).
 - #135 — Metadata-only: ISCIR PT C 4-2010 (recipiente metalice stabile sub presiune).
 - #138 — Metadata-only: CR 6-2013 (cod de proiectare pentru structuri din zidărie).
+- #139 — Metadata-only: P 118/2-2013 (instalații de stingere incendiu).
 
 ## Next practical steps
 
-1. Continue structural/fire-safety imports: P 118/2-2013, P 118/3-2015, NE 012-1/2007, NE 012-2/2010.
+1. Continue structural/fire-safety imports: P 118/3-2015, NE 012-1/2007, NE 012-2/2010.
 2. Continue ISCIR package imports from Ordin 663/2010: PT C6, PT C7, PT C8, PT C9, PT C10, one PR at a time.
 3. Keep graph exports synced after metadata relationship changes.
 4. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.

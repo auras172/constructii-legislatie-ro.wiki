@@ -4,7 +4,7 @@ This page lists all construction-related acts tracked by the repository.
 
 The wiki is an overview only. The repository metadata files (`metadata/acts/*.json`) are the source of truth for machine-readable fields. The `INDEX.md` at the repo root is the canonical status matrix.
 
-**Summary: 37 acts — 13 full-text + 24 metadata-only · 799 article anchors**
+**Summary: 38 acts — 13 full-text + 25 metadata-only · 799 article anchors**
 
 ## Full-text imports
 
@@ -151,6 +151,17 @@ The wiki is an overview only. The repository metadata files (`metadata/acts/*.js
 - Import log: `import-log/2026-06-28-normativ-p118-2025.md`
 - Source: MDLPA + Monitorul Oficial nr. 204/2025
 
+### Normativ P 118/2-2013
+
+- Status: metadata-only (text integral neimportat)
+- Domain: securitate la incendiu / instalații de stingere
+- Canonical citation: P 118/2-2013
+- Repository file: `legi/normativ-p118-2-2013.md`
+- Metadata file: `metadata/acts/normativ-p118-2-2013.json`
+- Import log: `import-log/2026-07-01-normativ-p118-2-2013.md`
+- Source: MDLPA reglementare28 — O.M.D.R.A.P. nr. 2.463/08.08.2013; M.Of. nr. 595 bis/24.09.2013
+- Caveat: `effective_date` is omitted because no explicit effective date was found in the official MDLPA row/PDF; the 2018 amendment is documented but not imported separately.
+
 ### Mc 001-2022
 
 - Status: metadata-only
@@ -256,7 +267,7 @@ The citation index is at `citations/citation-index.json` — 799 anchors across 
 
 Auto-detected references between acts are in `cross-references/`. Use `relationships-diff.md` to see which `related_acts` fields in metadata may need updating.
 
-Current graph snapshot after PR #138: 37 nodes, 61 confirmed edges, 0 needs_review edges.
+Current graph snapshot after PR #139: 38 nodes, 61 confirmed edges, 0 needs_review edges.
 
 ## Import policy
 

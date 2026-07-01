@@ -37,6 +37,7 @@ Done:
 - Legea 481/2004 — full official-source text import for civil protection.
 - OUG 21/2004 — full official-source text import for emergency management.
 - P 118-1/2025 — metadata-only entry for fire safety construction norm.
+- P 118/2-2013 — metadata-only entry for fire-safety extinguishing installations.
 - P 130-2025 — metadata-only entry for in-use construction monitoring.
 - Mc 001-2022 — metadata-only entry for building energy performance calculation.
 - CR 6-2013 — metadata-only entry for masonry structure design.
@@ -55,8 +56,9 @@ Next priority candidates:
 7. NP 007-2025 — DONE.
 8. NP 133-2022 Vol. I-III — DONE.
 9. CR 6-2013 — DONE.
-10. ISCIR starter prescriptions — DONE for PT A1/PT R2/PT CR4/PT CR8/PT C1/PT C4; continue with PT C6/PT C7/PT C8/PT C9/PT C10 from the same Ordin 663/2010 package.
-11. ANRE authorization/racordare — DONE for Ordin 66/2023, Ordin 65/2024, Ordin 59/2013; continue only with source-backed amendments.
+10. P 118/2-2013 — DONE.
+11. ISCIR starter prescriptions — DONE for PT A1/PT R2/PT CR4/PT CR8/PT C1/PT C4; continue with PT C6/PT C7/PT C8/PT C9/PT C10 from the same Ordin 663/2010 package.
+12. ANRE authorization/racordare — DONE for Ordin 66/2023, Ordin 65/2024, Ordin 59/2013; continue only with source-backed amendments.
 
 Each full-text import should include an import log.
 
@@ -69,7 +71,7 @@ Goal: make the repository useful as a knowledge graph.
 - Amending acts — schema support added.
 - Stable anchor conventions.
 - Provenance per relationship.
-- Graph review complete as of PR #104; current generated graph after subsequent imports: 37 nodes, 61 confirmed edges, 0 needs_review edges.
+- Graph review complete as of PR #104; current generated graph after subsequent imports: 38 nodes, 61 confirmed edges, 0 needs_review edges.
 
 ## Phase 3 — Public browsing
 
