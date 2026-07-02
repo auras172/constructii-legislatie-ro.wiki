@@ -20,14 +20,14 @@ The project keeps construction-related Romanian legal references in a Git-friend
 
 ## Current status (2026-07-02)
 
-- **45 acts tracked** — 13 full official-source text imports + 32 metadata-only entries.
+- **48 acts tracked** — 13 full official-source text imports + 35 metadata-only entries.
 - **799 canonical article anchors** across all full-text acts (`#art-N` format, linkable directly).
 - **Citation index** in `citations/citation-index.json` — every article mapped to its anchor and line number.
-- **Knowledge graph** in `graph/` — 45 nodes, 72 confirmed edges, 0 needs_review edges.
+- **Knowledge graph** in `graph/` — 48 nodes, 76 confirmed edges, 0 needs_review edges.
 - **Changelog** auto-generated from git history in `CHANGELOG.md` and `reports/changelog.json`.
-- **Repository health dashboard** in `reports/repository-health.md` — score 98.7/100.
+- **Repository health dashboard** in `reports/repository-health.md` — score 99.4/100.
 - **OCKI layer** — repository specification, knowledge graph specification, relationship specification, AI Contract, repository manifest, and bootstrap template are now in the repo.
-- **Machine-readable entry point** — `ocki-manifest.json` records 45 acts total, 13 full-text imports, and 32 metadata-only entries.
+- **Machine-readable entry point** — `ocki-manifest.json` records 48 acts total, 13 full-text imports, and 35 metadata-only entries.
 - Metadata schema v2 with relationship fields between acts.
 - Import logs record source/provenance for all imports.
 - CI validates metadata, Markdown hygiene, metadata/frontmatter parity, official text integrity, citation anchors, manifest generation, and health report.

@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-07-02 (updated after PR #150).
+Last updated: 2026-07-02 (updated after PR #158).
 
 This page summarizes what has been completed so far in `constructii-legislatie-ro`.
 
@@ -26,7 +26,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - PROMPTS.md for reusable AI-assisted contribution prompts.
 - PR template with mandatory 6-field Evidence Footer.
 
-### Official text and metadata (45 acts)
+### Official text and metadata (48 acts)
 
 Full-text imports:
 
@@ -51,6 +51,7 @@ Metadata-only entries:
 - Normativ P 118-1/2025 (securitate incendiu — 698 pag., metadata only)
 - Normativ P 118/2-2013 (instalații de stingere incendiu, metadata only)
 - Normativ P 118/3-2015 (instalații de detectare, semnalizare și avertizare incendiu, metadata only)
+- NP 086-2005 (instalații automate de stingere incendiu, metadata only; abrogat de P 118/2-2013)
 - Mc 001-2022 (performanță energetică clădiri / nZEB)
 - Normativ P 130-2025 (urmărire comportare exploatare)
 - Normativ P 100-1/2013 (Cod de proiectare seismică — clădiri noi)
@@ -64,8 +65,8 @@ Metadata-only entries:
 - CR 2-1-1.1/2022 (beton)
 - CR 6-2013 (structuri din zidărie)
 - NP 015-2022 (spitale)
-- ISCIR PT A1-2010, PT R2-2010, PT CR4-2009, PT CR8-2009, PT C1-2010, PT C4-2010
-- ANRE Ordin 66/2023, Ordin 59/2013, Ordin 65/2024
+- ISCIR PT A1-2010, PT R2-2010, PT CR4-2009, PT CR8-2009, PT C1-2010, PT C4-2010, PT C6-2010
+- ANRE Ordin 66/2023, Ordin 59/2013, Ordin 60/2024, Ordin 65/2024
 - NE 012 series — NE 012/1-2007, NE 012/2-2010, NE 012/1-2022, NE 012/2-2022 metadata-only entries (historical and active concrete norms).
 - ISC governance — OG 63/2001 and HG 525/2013 metadata-only entries.
 
@@ -85,7 +86,7 @@ Metadata-only entries:
 - Top cited: `lege-50-1991` (16×), `lege-10-1995` (8×), `lege-350-2001` (6×).
 - Output: `cross-references/relationships-auto.json` (aggregated) + `cross-references/relationships-diff.md` (diff vs existing `related_acts`).
 - Relationship graph review completed in PR #101 and PR #104; subsequent metadata imports keep `graph/graph.json` current.
-- Current graph snapshot after PR #150: **45 nodes, 72 confirmed edges, 0 needs_review edges**.
+- Current graph snapshot after PR #158: **48 nodes, 76 confirmed edges, 0 needs_review edges**.
 
 ### Changelog
 
@@ -96,7 +97,7 @@ Metadata-only entries:
 ### Repository health dashboard
 
 - `scripts/repository-health-report.mjs` generates `reports/repository-health.md` and `reports/repository-health.json`.
-- **Health score: 98.7 / 100**.
+- **Health score: 99.4 / 100**.
 - Current warnings are provenance/relationship hygiene warnings for metadata-only entries, not validation failures.
 - Covers: coverage matrix, statistics, import-log presence, parity checks.
 
@@ -106,7 +107,8 @@ Metadata-only entries:
 - `ocki-manifest.json` added as the machine-readable repository entry point.
 - Manifest generator added and guarded so counts are derived from `acts[]` and validated before write.
 - Validation scripts: `validate-metadata.mjs`, `check-markdown-hygiene.mjs`, `check-metadata-parity.mjs`, `check-official-text-integrity.mjs`, `validate-citation-anchors.mjs`, `generate-manifest.mjs`.
-- Import logs for all 13 full-text acts and all 32 metadata-only entries.
+- Import logs for all 13 full-text acts and all 35 metadata-only entries.
+- `scripts/audit-source-url.mjs` added as a safe source-audit helper; it verifies official URL availability and hashes fetched bodies without importing legal text.
 - Anchor convention documented in `docs/anchor-convention.md`.
 - Metadata model documented.
 - README documents the Verified Excerpts vs Generated Output boundary for future search/RAG workflows.
@@ -119,7 +121,7 @@ Metadata-only entries:
 - Relationship Type Specification added.
 - AI Contract v1 added.
 - Repository Bootstrap Template added under `templates/repository-template/`.
-- Repository Manifest added with current counts: 45 acts total, 13 full-text, 32 metadata-only.
+- Repository Manifest added with current counts: 48 acts total, 13 full-text, 35 metadata-only.
 
 ### Website
 
@@ -174,10 +176,16 @@ Metadata-only entries:
 - #147 — Metadata-only: NE 012/2-2022 (succesor activ NE 012/2-2010).
 - #148 — Metadata-only: OG 63/2001 (înființarea ISC; relație confirmată cu Legea 10/1995).
 - #150 — Metadata-only: HG 525/2013 (atribuții, structură și posturi ISC; relație confirmată cu OG 63/2001).
+- #152 — Source URL audit helper for safe provenance checks without text import.
+- #153 — Source audit workflow documentation.
+- #155 — Metadata-only: Ordin ANRE 60/2024 amendment to Ordin ANRE 59/2013.
+- #156 — Metadata-only: ISCIR PT C6-2010.
+- #157 — Promote Ordin ANRE 59/2013 citation to Normativ I7-2011.
+- #158 — Metadata-only: NP 086-2005 and P 118/2-2013 abrogation relationship.
 
 ## Next practical steps
 
-1. Continue ISCIR package imports from Ordin 663/2010: PT C6, PT C7, PT C8, PT C9, PT C10, one PR at a time.
+1. Continue ISCIR package imports from Ordin 663/2010: PT C7, PT C8, PT C9, PT C10, one PR at a time.
 2. Keep graph exports synced after metadata relationship changes.
 3. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
 4. Keep `ocki-manifest.json` and generated reports synced after each import.

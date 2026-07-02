@@ -4,7 +4,7 @@ This page lists all construction-related acts tracked by the repository.
 
 The wiki is an overview only. The repository metadata files (`metadata/acts/*.json`) are the source of truth for machine-readable fields. The `INDEX.md` at the repo root is the canonical status matrix.
 
-**Summary: 45 acts — 13 full-text + 32 metadata-only · 799 article anchors**
+**Summary: 48 acts — 13 full-text + 35 metadata-only · 799 article anchors**
 
 ## Full-text imports
 
@@ -174,6 +174,16 @@ The wiki is an overview only. The repository metadata files (`metadata/acts/*.js
 - Source: MDLPA reglementare28 — O.M.D.R.A.P. nr. 364/09.03.2015; M.Of. nr. 243 bis/09.04.2015
 - Caveat: MDLPA table says “Partea a II-a”, but the linked official PDF title page says “Partea a III-a”; repo canonical title follows the PDF.
 
+### Normativ NP 086-2005
+
+- Status: metadata-only (istoric, abrogat)
+- Domain: securitate la incendiu / instalații automate de stingere
+- Canonical citation: NP 086-2005
+- Repository file: `legi/normativ-np086-2005.md`
+- Metadata file: `metadata/acts/normativ-np086-2005.json`
+- Import log: `import-log/2026-07-02-normativ-np086-2005.md`
+- Relationship: abrogated by / linked from `normativ-p118-2-2013`.
+
 ### Mc 001-2022
 
 - Status: metadata-only
@@ -266,6 +276,7 @@ The wiki is an overview only. The repository metadata files (`metadata/acts/*.js
   - `ordin-anre-66-2023` — autorizarea electricienilor, verificatorilor de proiecte și experților tehnici în domeniul instalațiilor electrice tehnologice
   - `ordin-anre-65-2024` — amendament metadata-only la Ordinul ANRE 66/2023
   - `ordin-anre-59-2013` — racordarea utilizatorilor la rețelele electrice de interes public
+  - `ordin-anre-60-2024` — amendment metadata-only to Ordinul ANRE 59/2013; Art. II modifies the connection regulation.
 - Readiness documentation: `docs/anre-racordare-track-b-readiness.md`
 - Caveat: ANRE entries are metadata-only; full legal text is not imported.
 
@@ -280,8 +291,9 @@ The wiki is an overview only. The repository metadata files (`metadata/acts/*.js
   - `normativ-pt-cr8-2009`
   - `normativ-pt-c1-2010`
   - `normativ-pt-c4-2010`
+  - `normativ-pt-c6-2010`
 - Caveat: entries are tracked with official source/provenance; full technical text is not imported.
-- PT C1/PT C4 are from the official ISCIR / Monitorul Oficial combined PDF package for Ordin 663/2010.
+- PT C1/PT C4/PT C6 are from the official ISCIR / Monitorul Oficial combined PDF package for Ordin 663/2010.
 
 ## Citation anchors
 
@@ -299,7 +311,7 @@ The citation index is at `citations/citation-index.json` — 799 anchors across 
 
 Auto-detected references between acts are in `cross-references/`. Use `relationships-diff.md` to see which `related_acts` fields in metadata may need updating.
 
-Current graph snapshot after PR #150: 45 nodes, 72 confirmed edges, 0 needs_review edges.
+Current graph snapshot after PR #158: 48 nodes, 76 confirmed edges, 0 needs_review edges.
 
 ## Import policy
 
