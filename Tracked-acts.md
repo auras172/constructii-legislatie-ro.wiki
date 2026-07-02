@@ -4,7 +4,7 @@ This page lists all construction-related acts tracked by the repository.
 
 The wiki is an overview only. The repository metadata files (`metadata/acts/*.json`) are the source of truth for machine-readable fields. The `INDEX.md` at the repo root is the canonical status matrix.
 
-**Summary: 39 acts — 13 full-text + 26 metadata-only · 799 article anchors**
+**Summary: 45 acts — 13 full-text + 32 metadata-only · 799 article anchors**
 
 ## Full-text imports
 
@@ -238,6 +238,26 @@ The wiki is an overview only. The repository metadata files (`metadata/acts/*.js
 - Source: MDLPA reglementare5 — O.M.D.R.A.P. nr. 2.464/08.08.2013; M.Of. nr. 582 bis/13.09.2013
 - Caveat: `effective_date` is omitted because no explicit effective date was found in the official MDLPA page/PDF.
 
+### NE 012 — beton / beton armat / beton precomprimat
+
+- Status: metadata-only
+- Domain: `calitate`
+- Current tracked NE 012 entries:
+  - `normativ-ne012-1-2007` — Partea 1: producerea betonului; istoric, abrogat de NE 012/1-2022
+  - `normativ-ne012-2-2010` — Partea 2: executarea lucrărilor din beton; istoric, abrogat de NE 012/2-2022
+  - `normativ-ne012-1-2022` — Partea 1: producerea betonului; succesor activ
+  - `normativ-ne012-2-2022` — Partea 2: executarea lucrărilor din beton; succesor activ
+- Caveat: active 2022 entries preserve MDLPA-stated effective dates and document day-count discrepancies in import logs.
+
+### ISC governance
+
+- Status: metadata-only
+- Domain: `isc`
+- Current tracked ISC governance acts:
+  - `og-63-2001` — founding ordinance for Inspectoratul de Stat în Construcții; relates to `lege-10-1995`
+  - `hg-525-2013` — ISC attributions, organizational structure, post count, and vehicle fleet norms; relates to `og-63-2001`
+- Caveat: these are institutional/governance metadata entries, not full-text imports and not authority profiles.
+
 ### ANRE — autorizare și racordare
 
 - Status: metadata-only
@@ -279,7 +299,7 @@ The citation index is at `citations/citation-index.json` — 799 anchors across 
 
 Auto-detected references between acts are in `cross-references/`. Use `relationships-diff.md` to see which `related_acts` fields in metadata may need updating.
 
-Current graph snapshot after PR #142: 39 nodes, 63 confirmed edges, 0 needs_review edges.
+Current graph snapshot after PR #150: 45 nodes, 72 confirmed edges, 0 needs_review edges.
 
 ## Import policy
 

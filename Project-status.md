@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-07-01 (updated after PR #142).
+Last updated: 2026-07-02 (updated after PR #150).
 
 This page summarizes what has been completed so far in `constructii-legislatie-ro`.
 
@@ -26,7 +26,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - PROMPTS.md for reusable AI-assisted contribution prompts.
 - PR template with mandatory 6-field Evidence Footer.
 
-### Official text and metadata (39 acts)
+### Official text and metadata (45 acts)
 
 Full-text imports:
 
@@ -66,6 +66,8 @@ Metadata-only entries:
 - NP 015-2022 (spitale)
 - ISCIR PT A1-2010, PT R2-2010, PT CR4-2009, PT CR8-2009, PT C1-2010, PT C4-2010
 - ANRE Ordin 66/2023, Ordin 59/2013, Ordin 65/2024
+- NE 012 series — NE 012/1-2007, NE 012/2-2010, NE 012/1-2022, NE 012/2-2022 metadata-only entries (historical and active concrete norms).
+- ISC governance — OG 63/2001 and HG 525/2013 metadata-only entries.
 
 ### Citation engine
 
@@ -83,7 +85,7 @@ Metadata-only entries:
 - Top cited: `lege-50-1991` (16×), `lege-10-1995` (8×), `lege-350-2001` (6×).
 - Output: `cross-references/relationships-auto.json` (aggregated) + `cross-references/relationships-diff.md` (diff vs existing `related_acts`).
 - Relationship graph review completed in PR #101 and PR #104; subsequent metadata imports keep `graph/graph.json` current.
-- Current graph snapshot after PR #142: **39 nodes, 63 confirmed edges, 0 needs_review edges**.
+- Current graph snapshot after PR #150: **45 nodes, 72 confirmed edges, 0 needs_review edges**.
 
 ### Changelog
 
@@ -94,7 +96,7 @@ Metadata-only entries:
 ### Repository health dashboard
 
 - `scripts/repository-health-report.mjs` generates `reports/repository-health.md` and `reports/repository-health.json`.
-- **Health score: 98.5 / 100**.
+- **Health score: 98.7 / 100**.
 - Current warnings are provenance/relationship hygiene warnings for metadata-only entries, not validation failures.
 - Covers: coverage matrix, statistics, import-log presence, parity checks.
 
@@ -104,7 +106,7 @@ Metadata-only entries:
 - `ocki-manifest.json` added as the machine-readable repository entry point.
 - Manifest generator added and guarded so counts are derived from `acts[]` and validated before write.
 - Validation scripts: `validate-metadata.mjs`, `check-markdown-hygiene.mjs`, `check-metadata-parity.mjs`, `check-official-text-integrity.mjs`, `validate-citation-anchors.mjs`, `generate-manifest.mjs`.
-- Import logs for all 13 full-text acts and all 26 metadata-only entries.
+- Import logs for all 13 full-text acts and all 32 metadata-only entries.
 - Anchor convention documented in `docs/anchor-convention.md`.
 - Metadata model documented.
 - README documents the Verified Excerpts vs Generated Output boundary for future search/RAG workflows.
@@ -117,7 +119,7 @@ Metadata-only entries:
 - Relationship Type Specification added.
 - AI Contract v1 added.
 - Repository Bootstrap Template added under `templates/repository-template/`.
-- Repository Manifest added with current counts: 39 acts total, 13 full-text, 26 metadata-only.
+- Repository Manifest added with current counts: 45 acts total, 13 full-text, 32 metadata-only.
 
 ### Website
 
@@ -166,16 +168,21 @@ Metadata-only entries:
 - #140 — Metadata-only: P 118/3-2015 (instalații de detectare, semnalizare și avertizare incendiu).
 - #141 — Fix P 118-1/2025 import-log provenance alignment.
 - #142 — Promote Legea 307/2006 citations to P 118-1/2025 and P 118/3-2015 into graph metadata.
+- #144 — Metadata-only: NE 012/1-2007 (producerea betonului, istoric, abrogat).
+- #145 — Metadata-only: NE 012/2-2010 (executarea lucrărilor din beton, istoric, abrogat).
+- #146 — Metadata-only: NE 012/1-2022 (succesor activ NE 012/1-2007).
+- #147 — Metadata-only: NE 012/2-2022 (succesor activ NE 012/2-2010).
+- #148 — Metadata-only: OG 63/2001 (înființarea ISC; relație confirmată cu Legea 10/1995).
+- #150 — Metadata-only: HG 525/2013 (atribuții, structură și posturi ISC; relație confirmată cu OG 63/2001).
 
 ## Next practical steps
 
-1. Continue structural/material imports: NE 012-1/2007, NE 012-2/2010.
-2. Continue ISCIR package imports from Ordin 663/2010: PT C6, PT C7, PT C8, PT C9, PT C10, one PR at a time.
-3. Keep graph exports synced after metadata relationship changes.
-4. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
-5. Keep `ocki-manifest.json` and generated reports synced after each import.
-6. Improve site badges for `text complet` vs `metadata-only`.
-7. Continue source-backed relationship promotion after focused audits.
+1. Continue ISCIR package imports from Ordin 663/2010: PT C6, PT C7, PT C8, PT C9, PT C10, one PR at a time.
+2. Keep graph exports synced after metadata relationship changes.
+3. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
+4. Keep `ocki-manifest.json` and generated reports synced after each import.
+5. Improve site badges for `text complet` vs `metadata-only`.
+6. Continue source-backed relationship promotion after focused audits.
 
 ## Guardrails
 
