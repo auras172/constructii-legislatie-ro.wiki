@@ -4,7 +4,7 @@ This page lists all construction-related acts tracked by the repository.
 
 The wiki is an overview only. The repository metadata files (`metadata/acts/*.json`) are the source of truth for machine-readable fields. The `INDEX.md` at the repo root is the canonical status matrix.
 
-**Summary: 50 acts — 13 full-text + 37 metadata-only · 799 article anchors**
+**Summary: 52 acts — 13 full-text + 39 metadata-only · 799 article anchors**
 
 ## Full-text imports
 
@@ -276,6 +276,7 @@ The wiki is an overview only. The repository metadata files (`metadata/acts/*.js
   - `ordin-anre-66-2023` — autorizarea electricienilor, verificatorilor de proiecte și experților tehnici în domeniul instalațiilor electrice tehnologice
   - `ordin-anre-65-2024` — amendament metadata-only la Ordinul ANRE 66/2023
   - `ordin-anre-59-2013` — racordarea utilizatorilor la rețelele electrice de interes public
+  - `hg-90-2008` — previous electricity-connection regulation, imported as effective-date dependency for Ordin ANRE 59/2013
   - `ordin-anre-53-2024` — metodologia privind alocarea capacității rețelei electrice pentru racordarea locurilor de producere; modifică Ordinul ANRE 59/2013
   - `ordin-anre-60-2024` — amendment metadata-only to Ordinul ANRE 59/2013; Art. II modifies the connection regulation.
 - Readiness documentation: `docs/anre-racordare-track-b-readiness.md`
@@ -294,8 +295,9 @@ The wiki is an overview only. The repository metadata files (`metadata/acts/*.js
   - `normativ-pt-c4-2010`
   - `normativ-pt-c6-2010`
   - `normativ-pt-c7-2010`
+  - `normativ-pt-c8-2010`
 - Caveat: entries are tracked with official source/provenance; full technical text is not imported.
-- PT C1/PT C4/PT C6/PT C7 are from the official ISCIR / Monitorul Oficial combined PDF package for Ordin 663/2010.
+- PT C1/PT C4/PT C6/PT C7/PT C8 are from the official ISCIR / Monitorul Oficial combined PDF package for Ordin 663/2010.
 
 ## Citation anchors
 
@@ -313,7 +315,7 @@ The citation index is at `citations/citation-index.json` — 799 anchors across 
 
 Auto-detected references between acts are in `cross-references/`. Use `relationships-diff.md` to see which `related_acts` fields in metadata may need updating.
 
-Current graph snapshot after PR #167: 50 nodes, 84 confirmed edges, 0 needs_review edges.
+Current graph snapshot after PR #173: 52 nodes, 87 confirmed edges, 0 needs_review edges.
 
 ## Import policy
 
