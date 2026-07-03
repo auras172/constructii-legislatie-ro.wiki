@@ -45,7 +45,7 @@ Done:
 - CR 6-2013 — metadata-only entry for masonry structure design.
 - ANRE Track A — Ordin 66/2023 and Ordin 65/2024 metadata-only entries.
 - ANRE Track B — Ordin 59/2013 readiness document and metadata-only entry; Ordin 53/2024 and Ordin 60/2024 amendment metadata imported; HG 90/2008 imported as effective-date dependency.
-- ISCIR starter coverage — PT A1-2010, PT R2-2010, PT CR4-2009, PT CR8-2009, PT C1-2010, PT C4-2010, PT C6-2010, PT C7-2010, PT C8-2010 metadata-only entries.
+- ISCIR starter coverage — PT A1-2010, PT R2-2010, PT CR4-2009, PT CR8-2009, PT C1-2010, PT C4-2010, PT C6-2010, PT C7-2010, PT C8-2010, PT C9-2010, PT C10-2010 metadata-only entries.
 - NE 012 concrete norm series — NE 012/1-2007, NE 012/2-2010, NE 012/1-2022, NE 012/2-2022 metadata-only entries.
 - ISC governance — OG 63/2001 and HG 525/2013 metadata-only entries.
 
@@ -62,7 +62,7 @@ Next priority candidates:
 9. CR 6-2013 — DONE.
 10. P 118/2-2013 — DONE.
 11. P 118/3-2015 — DONE.
-12. ISCIR starter prescriptions — DONE for PT A1/PT R2/PT CR4/PT CR8/PT C1/PT C4/PT C6/PT C7/PT C8; continue with PT C9/PT C10 from the same Ordin 663/2010 package.
+12. ISCIR starter prescriptions — DONE for PT A1/PT R2/PT CR4/PT CR8/PT C1/PT C4/PT C6/PT C7/PT C8/PT C9/PT C10; Ordin 663/2010 PT C package coverage is complete for tracked entries.
 13. ANRE authorization/racordare — DONE for Ordin 66/2023, Ordin 65/2024, Ordin 59/2013, Ordin 53/2024, Ordin 60/2024, HG 90/2008; continue only with source-backed amendments.
 14. NE 012 concrete norm series — DONE for 2007/2010 historical entries and 2022 active successors.
 15. ISC governance starters — DONE for OG 63/2001 and HG 525/2013.
@@ -79,7 +79,7 @@ Goal: make the repository useful as a knowledge graph.
 - Amending acts — schema support added.
 - Stable anchor conventions.
 - Provenance per relationship.
-- Graph review complete as of PR #104; current generated graph after subsequent imports: 52 nodes, 87 confirmed edges, 0 needs_review edges.
+- Graph review complete as of PR #104; current generated graph after subsequent imports: 54 nodes, 89 confirmed edges, 0 needs_review edges.
 
 ## Phase 3 — Public browsing
 
@@ -98,7 +98,7 @@ Goal: make the dataset safe for search and RAG.
 - Source-backed excerpts.
 - Stable citations.
 - Structured provenance.
-- Official-text block hash mechanism added; recorded hashes for the 13 existing full-text imports still need backfill.
+- Official-text block hash mechanism added; recorded hashes for the 13 existing full-text imports are backfilled and validated.
 - Verified Excerpts vs Generated Output boundary documented in README.
 - Central `INDEX.md` status matrix added for humans and AI agents.
 - `ocki-manifest.json` added as a machine-readable entry point.
