@@ -41,6 +41,7 @@ Done:
 - P 118/3-2015 — metadata-only entry for fire detection, signaling, and warning installations.
 - NP 086-2005 — metadata-only historical predecessor abrogated by P 118/2-2013.
 - P 130-2025 — metadata-only entry for in-use construction monitoring.
+- RTC 3-2022 — metadata-only ghid for nZEB / construction energy performance technical solutions.
 - Mc 001-2022 — metadata-only entry for building energy performance calculation.
 - CR 6-2013 — metadata-only entry for masonry structure design.
 - ANRE Track A — Ordin 66/2023 and Ordin 65/2024 metadata-only entries.
@@ -67,6 +68,7 @@ Next priority candidates:
 14. NE 012 concrete norm series — DONE for 2007/2010 historical entries and 2022 active successors.
 15. ISC governance starters — DONE for OG 63/2001 and HG 525/2013.
 16. NP 086-2005 — DONE as historical predecessor for P 118/2-2013.
+17. RTC 3-2022 — DONE as metadata-only ghid with MDLPA / Monitorul Oficial provenance.
 
 Each full-text import should include an import log.
 
@@ -79,7 +81,7 @@ Goal: make the repository useful as a knowledge graph.
 - Amending acts — schema support added.
 - Stable anchor conventions.
 - Provenance per relationship.
-- Graph review complete as of PR #104; current generated graph after subsequent imports: 60 nodes, 95 confirmed edges, 0 needs_review edges.
+- Graph review complete as of PR #104; current generated graph after subsequent imports: 61 nodes, 98 confirmed edges, 0 needs_review edges.
 
 ## Phase 3 — Public browsing
 

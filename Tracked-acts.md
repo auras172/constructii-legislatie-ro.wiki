@@ -4,7 +4,7 @@ This page lists all construction-related acts tracked by the repository.
 
 The wiki is an overview only. The repository metadata files (`metadata/acts/*.json`) are the source of truth for machine-readable fields. The `INDEX.md` at the repo root is the canonical status matrix.
 
-**Summary: 60 acts — 13 full-text + 47 metadata-only · 799 article anchors**
+**Summary: 61 acts — 13 full-text + 48 metadata-only · 799 article anchors**
 
 ## Full-text imports
 
@@ -193,6 +193,16 @@ The wiki is an overview only. The repository metadata files (`metadata/acts/*.js
 - Import log: `import-log/2026-06-28-metodologie-mc001-2022.md`
 - Source: MDLPA + Monitorul Oficial reference
 
+### RTC 3-2022
+
+- Status: metadata-only
+- Domain: nZEB / performanță termică și energetică a clădirilor
+- Canonical citation: RTC 3-2022
+- Repository file: `legi/ghid-rtc3-2022.md`
+- Metadata file: `metadata/acts/ghid-rtc3-2022.json`
+- Import log: `import-log/2026-07-05-ghid-rtc3-2022.md`
+- Source: MDLPA + Monitorul Oficial reference
+
 ### Normativ P 130-2025
 
 - Status: metadata-only
@@ -324,7 +334,7 @@ The citation index is at `citations/citation-index.json` — 799 anchors across 
 
 Auto-detected references between acts are in `cross-references/`. Use `relationships-diff.md` to see which `related_acts` fields in metadata may need updating.
 
-Current graph snapshot after PR #186: 60 nodes, 95 confirmed edges, 0 needs_review edges.
+Current graph snapshot after PR #192: 61 nodes, 98 confirmed edges, 0 needs_review edges.
 
 ## Import policy
 
