@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-07-14 (updated after PR #203).
+Last updated: 2026-07-15 (updated after PR #212).
 
 This page summarizes what has been completed so far in `constructii-legislatie-ro`.
 
@@ -26,7 +26,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - PROMPTS.md for reusable AI-assisted contribution prompts.
 - PR template with mandatory 6-field Evidence Footer.
 
-### Official text and metadata (64 acts)
+### Official text and metadata (70 acts)
 
 Full-text imports:
 
@@ -51,6 +51,7 @@ Metadata-only entries:
 - Normativ P 118-1/2025 (securitate incendiu — 698 pag., metadata only)
 - Normativ P 118/2-2013 (instalații de stingere incendiu, metadata only)
 - Normativ P 118/3-2015 (instalații de detectare, semnalizare și avertizare incendiu, metadata only)
+- Legea 141/2026 (accelerarea implementării investițiilor publice în domeniul construcțiilor, metadata only)
 - NP 086-2005 (instalații automate de stingere incendiu, metadata only; abrogat de P 118/2-2013)
 - Mc 001-2022 (performanță energetică clădiri / nZEB)
 - RTC 3-2022 (ghid nZEB / soluții tehnice pentru performanță energetică, metadata only)
@@ -67,7 +68,7 @@ Metadata-only entries:
 - CR 6-2013 (structuri din zidărie)
 - NP 015-2022 (spitale)
 - ISCIR PT A1-2010, PT R1-2010, PT R2-2010, PT R3-2010, PT R8-2010, PT CR4-2009, PT CR8-2009, PT C1-2010, PT C4-2010, PT C6-2010, PT C7-2010, PT C8-2010, PT C9-2010, PT C10-2010
-- ANRE Ordin 66/2023, Ordin 59/2013, Ordin 17/2022, Ordin 81/2022, Ordin 133/2022, Ordin 4/2023, Ordin 70/2023, Ordin 20/2025, Ordin 53/2024, Ordin 60/2024, Ordin 65/2024, HG 90/2008
+- ANRE Ordin 66/2023, Ordin 59/2013, Ordin 17/2022, Ordin 81/2022, Ordin 133/2022, Ordin 4/2023, Ordin 70/2023, Ordin 20/2025, Ordin 15/2026, Ordin 53/2024, Ordin 60/2024, Ordin 65/2024, Ordin 160/2020, Ordin 68/2020, Ordin 22/2020, Ordin 16/2021, HG 90/2008
 - NE 012 series — NE 012/1-2007, NE 012/2-2010, NE 012/1-2022, NE 012/2-2022 metadata-only entries (historical and active concrete norms).
 - ISC governance — OG 63/2001 and HG 525/2013 metadata-only entries.
 
@@ -87,7 +88,7 @@ Metadata-only entries:
 - Top cited: `lege-50-1991` (16×), `lege-10-1995` (8×), `lege-350-2001` (6×).
 - Output: `cross-references/relationships-auto.json` (aggregated) + `cross-references/relationships-diff.md` (diff vs existing `related_acts`).
 - Relationship graph review completed in PR #101 and PR #104; subsequent metadata imports keep `graph/graph.json` current.
-- Current graph snapshot after PR #203: **64 nodes, 101 confirmed edges, 0 needs_review edges**.
+- Current graph snapshot after PR #212: **70 nodes, 110 confirmed edges, 0 needs_review edges**.
 
 ### Changelog
 
@@ -108,7 +109,7 @@ Metadata-only entries:
 - `ocki-manifest.json` added as the machine-readable repository entry point.
 - Manifest generator added and guarded so counts are derived from `acts[]` and validated before write.
 - Validation scripts: `validate-metadata.mjs`, `check-markdown-hygiene.mjs`, `check-metadata-parity.mjs`, `check-official-text-integrity.mjs`, `validate-citation-anchors.mjs`, `generate-manifest.mjs`.
-- Import logs for all 13 full-text acts and all 51 metadata-only entries.
+- Import logs for all 13 full-text acts and all 57 metadata-only entries.
 - `scripts/audit-source-url.mjs` added as a safe source-audit helper; it verifies official URL availability and hashes fetched bodies without importing legal text.
 - `scripts/hash-official-text.mjs` and the extended official text integrity checker validate recorded hashes for all 13 imported official-text blocks.
 - Anchor convention documented in `docs/anchor-convention.md`.
@@ -123,7 +124,7 @@ Metadata-only entries:
 - Relationship Type Specification added.
 - AI Contract v1 added.
 - Repository Bootstrap Template added under `templates/repository-template/`.
-- Repository Manifest added with current counts: 64 acts total, 13 full-text, 51 metadata-only.
+- Repository Manifest added with current counts: 70 acts total, 13 full-text, 57 metadata-only.
 
 ### Website
 
@@ -212,6 +213,15 @@ Metadata-only entries:
 - #201 — Documentation/status refresh after Ordin ANRE 70/2023 import.
 - #202 — Metadata-only: Ordin ANRE 20/2025 amendment to Ordin ANRE 59/2013.
 - #203 — Documentation/status refresh after Ordin ANRE 20/2025 import.
+- #204 — Metadata-only: Ordin ANRE 15/2026 amendment to Ordin ANRE 59/2013 and Ordin ANRE 53/2024.
+- #205 — Metadata-only: Ordin ANRE 160/2020 amendment to Ordin ANRE 59/2013.
+- #206 — Metadata-only: Ordin ANRE 68/2020 amendment to Ordin ANRE 59/2013.
+- #207 — Metadata-only: Ordin ANRE 22/2020 amendment to Ordin ANRE 59/2013.
+- #208 — Metadata-only: Ordin ANRE 16/2021 amendment to Ordin ANRE 59/2013.
+- #209 — Documentation-only: Mermaid graph overview.
+- #210 — Fix Ordin ANRE 16/2021 and Ordin ANRE 59/2013 check-date provenance.
+- #211 — Fix Ordin ANRE 59/2013 Markdown frontmatter check date.
+- #212 — Metadata-only: Legea 141/2026 for accelerating public construction investments.
 
 ## Next practical steps
 
