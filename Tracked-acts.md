@@ -4,7 +4,7 @@ This page lists all construction-related acts tracked by the repository.
 
 The wiki is an overview only. The repository metadata files (`metadata/acts/*.json`) are the source of truth for machine-readable fields. The `INDEX.md` at the repo root is the canonical status matrix.
 
-**Summary: 63 acts — 13 full-text + 50 metadata-only · 799 article anchors**
+**Summary: 64 acts — 13 full-text + 51 metadata-only · 799 article anchors**
 
 ## Full-text imports
 
@@ -292,6 +292,7 @@ The wiki is an overview only. The repository metadata files (`metadata/acts/*.js
   - `ordin-anre-133-2022` — amendment metadata-only to Ordinul ANRE 59/2013
   - `ordin-anre-4-2023` — amendment metadata-only to Ordinul ANRE 59/2013
   - `ordin-anre-70-2023` — amendment metadata-only to Ordinul ANRE 59/2013; official Portal Legislativ link availability issue documented in repo import log
+  - `ordin-anre-20-2025` — amendment metadata-only to Ordinul ANRE 59/2013; effective date 01.06.2025 per Art. XII
   - `ordin-anre-53-2024` — metodologia privind alocarea capacității rețelei electrice pentru racordarea locurilor de producere; modifică Ordinul ANRE 59/2013
   - `ordin-anre-60-2024` — amendment metadata-only to Ordinul ANRE 59/2013; Art. II modifies the connection regulation.
 - Readiness documentation: `docs/anre-racordare-track-b-readiness.md`
@@ -336,7 +337,7 @@ The citation index is at `citations/citation-index.json` — 799 anchors across 
 
 Auto-detected references between acts are in `cross-references/`. Use `relationships-diff.md` to see which `related_acts` fields in metadata may need updating.
 
-Current graph snapshot after PR #201: 63 nodes, 100 confirmed edges, 0 needs_review edges.
+Current graph snapshot after PR #203: 64 nodes, 101 confirmed edges, 0 needs_review edges.
 
 ## Import policy
 
