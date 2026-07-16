@@ -18,12 +18,12 @@ The project keeps construction-related Romanian legal references in a Git-friend
 - Auto-detected cross-reference graph between acts.
 - A small static website for browsing.
 
-## Current status (2026-07-15)
+## Current status (2026-07-17)
 
 - **70 acts tracked** — 13 full official-source text imports + 57 metadata-only entries.
 - **799 canonical article anchors** across all full-text acts (`#art-N` format, linkable directly).
 - **Citation index** in `citations/citation-index.json` — every article mapped to its anchor and line number.
-- **Knowledge graph** in `graph/` — 70 nodes, 110 confirmed edges, 0 needs_review edges.
+- **Knowledge graph** in `graph/` — 70 nodes, 111 confirmed edges, 0 needs_review edges.
 - **Changelog** auto-generated from git history in `CHANGELOG.md` and `reports/changelog.json`.
 - **Repository health dashboard** in `reports/repository-health.md` — score 100/100, 0 warnings.
 - **OCKI layer** — repository specification, knowledge graph specification, relationship specification, AI Contract, repository manifest, and bootstrap template are now in the repo.

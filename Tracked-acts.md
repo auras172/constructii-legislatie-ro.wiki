@@ -348,7 +348,7 @@ The citation index is at `citations/citation-index.json` — 799 anchors across 
 
 Auto-detected references between acts are in `cross-references/`. Use `relationships-diff.md` to see which `related_acts` fields in metadata may need updating.
 
-Current graph snapshot after PR #212: 70 nodes, 110 confirmed edges, 0 needs_review edges.
+Current graph snapshot after PR #223: 70 nodes, 111 confirmed edges, 0 needs_review edges.
 
 ## Import policy
 

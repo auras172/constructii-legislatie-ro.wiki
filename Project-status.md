@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-07-15 (updated after PR #212).
+Last updated: 2026-07-17 (updated after PR #223).
 
 This page summarizes what has been completed so far in `constructii-legislatie-ro`.
 
@@ -83,12 +83,12 @@ Metadata-only entries:
 ### Cross-reference graph
 
 - `scripts/detect-cross-references.mjs` scans official text for act references (Legea/HG/OUG/Ordin patterns).
-- **272 references found** across 13 source acts.
-- **42 resolved** to known slugs in the repo; 230 point to acts not yet imported.
-- Top cited: `lege-50-1991` (16×), `lege-10-1995` (8×), `lege-350-2001` (6×).
+- **293 references found** across 13 source acts.
+- **46 resolved** to known slugs in the repo; 247 point to acts not yet imported.
+- Top cited: `lege-50-1991` (19×), `lege-10-1995` (8×), `lege-350-2001` (6×).
 - Output: `cross-references/relationships-auto.json` (aggregated) + `cross-references/relationships-diff.md` (diff vs existing `related_acts`).
 - Relationship graph review completed in PR #101 and PR #104; subsequent metadata imports keep `graph/graph.json` current.
-- Current graph snapshot after PR #212: **70 nodes, 110 confirmed edges, 0 needs_review edges**.
+- Current graph snapshot after PR #223: **70 nodes, 111 confirmed edges, 0 needs_review edges**.
 
 ### Changelog
 
@@ -222,15 +222,22 @@ Metadata-only entries:
 - #210 — Fix Ordin ANRE 16/2021 and Ordin ANRE 59/2013 check-date provenance.
 - #211 — Fix Ordin ANRE 59/2013 Markdown frontmatter check date.
 - #212 — Metadata-only: Legea 141/2026 for accelerating public construction investments.
+- #213 — Documentation/status refresh after Legea 141/2026 import.
+- #215 — Clarify Legea 141/2026 provenance, effective date, and manifest counts.
+- #217 — Add E-monitor provenance for Legea 141/2026.
+- #218 — Reconcile Legea 350/2001 to the latest Portal Legislativ consolidated source.
+- #219 — Site badges for full-text vs metadata-only acts.
+- #220 — Refresh cross-reference artifacts after the Legea 350/2001 reconciliation.
+- #223 — Resolve the Legea 10/1995 → HG 525/2013 graph edge and return graph to 0 pending.
 
 ## Next practical steps
 
 1. Continue ISCIR expansion only with source-backed candidates beyond the completed Ordin 663/2010 PT C package.
 2. Keep graph exports synced after metadata relationship changes.
-3. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
-4. Keep `ocki-manifest.json` and generated reports synced after each import.
-5. Improve site badges for `text complet` vs `metadata-only`.
-6. Continue source-backed relationship promotion after focused audits.
+3. Keep `ocki-manifest.json` and generated reports synced after each import.
+4. Continue source-backed relationship promotion after focused audits.
+5. Continue MDLPA metadata-only expansion from the remaining backlog.
+6. Improve contributor-facing docs and good-first issue hygiene.
 
 ## Guardrails
 

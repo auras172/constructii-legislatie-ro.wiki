@@ -25,7 +25,7 @@ Done:
 
 - Legea 50/1991 — full official-source text import.
 - Legea 10/1995 — full official-source text import.
-- Legea 350/2001 — full official-source text import from a 2016 Portal Legislativ snapshot; latest-version reconciliation remains open.
+- Legea 350/2001 — full official-source text import reconciled to the latest Portal Legislativ consolidated source checked in PR #218.
 - Ordin MDRAP 839/2009 — full official-source text import (ORDIN + NORMA combined; NORMA actualizată la 05.10.2022).
 - HG 343/2017 — full official-source text import; article heading/count convention needs a cleanup follow-up.
 - Legea 372/2005 — full official-source text import for nZEB / building energy performance.
@@ -54,10 +54,10 @@ Done:
 Next priority candidates:
 
 1. Resolve HG 343/2017 article heading/count ambiguity.
-2. Reconcile Legea 350/2001 to the latest consolidated Portal Legislativ version.
-3. Add automated checks for `OFFICIAL_TEXT_START` / `OFFICIAL_TEXT_END` and import-log presence.
-4. Improve site badges for `text complet` vs `metadata-only`.
-5. Keep `ocki-manifest.json` and generated reports synced after each import.
+2. Add automated checks for `OFFICIAL_TEXT_START` / `OFFICIAL_TEXT_END` and import-log presence.
+3. Keep `ocki-manifest.json` and generated reports synced after each import.
+4. Continue source-backed metadata-only expansion from the MDLPA backlog.
+5. Continue source-backed relationship promotion after focused audits.
 6. P 100-1/2013 — DONE.
 7. NP 007-2025 — DONE.
 8. NP 133-2022 Vol. I-III — DONE.
@@ -82,7 +82,7 @@ Goal: make the repository useful as a knowledge graph.
 - Amending acts — schema support added.
 - Stable anchor conventions.
 - Provenance per relationship.
-- Graph review complete as of PR #104; current generated graph after subsequent imports: 70 nodes, 110 confirmed edges, 0 needs_review edges.
+- Graph review complete as of PR #104; current generated graph after subsequent imports and PR #223: 70 nodes, 111 confirmed edges, 0 needs_review edges.
 
 ## Phase 3 — Public browsing
 
@@ -91,7 +91,7 @@ Goal: make the site useful for humans without becoming a legal advice product.
 - Per-act pages.
 - Provenance pages.
 - Static search.
-- Status badges: metadata-only vs imported text.
+- Status badges: metadata-only vs imported text added in PR #219.
 - Better issue/contribution links.
 
 ## Phase 4 — AI-ready infrastructure
