@@ -4,7 +4,7 @@ This page lists all construction-related acts tracked by the repository.
 
 The wiki is an overview only. The repository metadata files (`metadata/acts/*.json`) are the source of truth for machine-readable fields. The `INDEX.md` at the repo root is the canonical status matrix.
 
-**Summary: 70 acts — 13 full-text + 57 metadata-only · 799 article anchors**
+**Summary: 73 acts — 13 full-text + 60 metadata-only · 799 article anchors**
 
 ## Full-text imports
 
@@ -140,6 +140,17 @@ The wiki is an overview only. The repository metadata files (`metadata/acts/*.js
 - Source: Portal Legislativ / legislatie.just.ro
 
 ## Metadata-only entries
+
+### OUG 31/2025
+
+- Status: metadata-only
+- Domain: urbanism / construcții
+- Canonical citation: OUG nr. 31/2025
+- Repository file: `legi/oug-31-2025.md`
+- Metadata file: `metadata/acts/oug-31-2025.json`
+- Import log: `import-log/2026-08-02-oug-31-2025.md`
+- Source: Portal Legislativ ID 297058; M.Of. nr. 393/30.04.2025
+- Relationships: explicitly amends Legea 350/2001 and Legea 50/1991.
 
 ### Legea 141/2026
 
@@ -348,7 +359,7 @@ The citation index is at `citations/citation-index.json` — 799 anchors across 
 
 Auto-detected references between acts are in `cross-references/`. Use `relationships-diff.md` to see which `related_acts` fields in metadata may need updating.
 
-Current graph snapshot after PR #223: 70 nodes, 111 confirmed edges, 0 needs_review edges.
+Current graph snapshot after PR #266: 73 nodes, 122 confirmed edges, 0 needs_review edges.
 
 ## Import policy
 

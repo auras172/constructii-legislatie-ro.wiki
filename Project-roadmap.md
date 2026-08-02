@@ -37,6 +37,7 @@ Done:
 - Legea 481/2004 — full official-source text import for civil protection.
 - OUG 21/2004 — full official-source text import for emergency management.
 - Legea 141/2026 — metadata-only entry for accelerating public construction investments.
+- OUG 31/2025 — metadata-only entry for simplifying procedures in urbanism and construction; amends Legea 350/2001 and Legea 50/1991.
 - P 118-1/2025 — metadata-only entry for fire safety construction norm.
 - P 118/2-2013 — metadata-only entry for fire-safety extinguishing installations.
 - P 118/3-2015 — metadata-only entry for fire detection, signaling, and warning installations.
@@ -47,6 +48,7 @@ Done:
 - CR 6-2013 — metadata-only entry for masonry structure design.
 - ANRE Track A — Ordin 66/2023 and Ordin 65/2024 metadata-only entries.
 - ANRE Track B — Ordin 59/2013 readiness document and metadata-only entry; Ordin 17/2022, Ordin 81/2022, Ordin 133/2022, Ordin 4/2023, Ordin 70/2023, Ordin 20/2025, Ordin 15/2026, Ordin 53/2024, Ordin 60/2024, Ordin 160/2020, Ordin 68/2020, Ordin 22/2020, and Ordin 16/2021 amendment metadata imported; HG 90/2008 imported as effective-date dependency.
+- Fire authorization methodology — HG 571/2016 and Ordin MAI 180/2022 metadata-only entries imported.
 - ISCIR starter coverage — PT A1-2010, PT R1-2010, PT R2-2010, PT R3-2010, PT R8-2010, PT CR4-2009, PT CR8-2009, PT C1-2010, PT C4-2010, PT C6-2010, PT C7-2010, PT C8-2010, PT C9-2010, PT C10-2010 metadata-only entries.
 - NE 012 concrete norm series — NE 012/1-2007, NE 012/2-2010, NE 012/1-2022, NE 012/2-2022 metadata-only entries.
 - ISC governance — OG 63/2001 and HG 525/2013 metadata-only entries.
@@ -82,7 +84,7 @@ Goal: make the repository useful as a knowledge graph.
 - Amending acts — schema support added.
 - Stable anchor conventions.
 - Provenance per relationship.
-- Graph review complete as of PR #104; current generated graph after subsequent imports and PR #223: 70 nodes, 111 confirmed edges, 0 needs_review edges.
+- Graph review complete as of PR #104; current generated graph after subsequent imports and PR #266: 73 nodes, 122 confirmed edges, 0 needs_review edges.
 
 ## Phase 3 — Public browsing
 

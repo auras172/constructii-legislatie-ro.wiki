@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-07-17 (updated after PR #223).
+Last updated: 2026-08-02 (updated after PR #266).
 
 This page summarizes what has been completed so far in `constructii-legislatie-ro`.
 
@@ -26,7 +26,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - PROMPTS.md for reusable AI-assisted contribution prompts.
 - PR template with mandatory 6-field Evidence Footer.
 
-### Official text and metadata (70 acts)
+### Official text and metadata (73 acts)
 
 Full-text imports:
 
@@ -52,6 +52,7 @@ Metadata-only entries:
 - Normativ P 118/2-2013 (instalații de stingere incendiu, metadata only)
 - Normativ P 118/3-2015 (instalații de detectare, semnalizare și avertizare incendiu, metadata only)
 - Legea 141/2026 (accelerarea implementării investițiilor publice în domeniul construcțiilor, metadata only)
+- OUG 31/2025 (simplificarea procedurilor în urbanism și construcții; modifică Legea 350/2001 și Legea 50/1991, metadata only)
 - NP 086-2005 (instalații automate de stingere incendiu, metadata only; abrogat de P 118/2-2013)
 - Mc 001-2022 (performanță energetică clădiri / nZEB)
 - RTC 3-2022 (ghid nZEB / soluții tehnice pentru performanță energetică, metadata only)
@@ -88,7 +89,7 @@ Metadata-only entries:
 - Top cited: `lege-50-1991` (19×), `lege-10-1995` (8×), `lege-350-2001` (6×).
 - Output: `cross-references/relationships-auto.json` (aggregated) + `cross-references/relationships-diff.md` (diff vs existing `related_acts`).
 - Relationship graph review completed in PR #101 and PR #104; subsequent metadata imports keep `graph/graph.json` current.
-- Current graph snapshot after PR #223: **70 nodes, 111 confirmed edges, 0 needs_review edges**.
+- Current graph snapshot after PR #266: **73 nodes, 122 confirmed edges, 0 needs_review edges**.
 
 ### Changelog
 
@@ -109,7 +110,7 @@ Metadata-only entries:
 - `ocki-manifest.json` added as the machine-readable repository entry point.
 - Manifest generator added and guarded so counts are derived from `acts[]` and validated before write.
 - Validation scripts: `validate-metadata.mjs`, `check-markdown-hygiene.mjs`, `check-metadata-parity.mjs`, `check-official-text-integrity.mjs`, `validate-citation-anchors.mjs`, `generate-manifest.mjs`.
-- Import logs for all 13 full-text acts and all 57 metadata-only entries.
+- Import logs for all 13 full-text acts and all 60 metadata-only entries.
 - `scripts/audit-source-url.mjs` added as a safe source-audit helper; it verifies official URL availability and hashes fetched bodies without importing legal text.
 - `scripts/hash-official-text.mjs` and the extended official text integrity checker validate recorded hashes for all 13 imported official-text blocks.
 - Anchor convention documented in `docs/anchor-convention.md`.
@@ -124,7 +125,7 @@ Metadata-only entries:
 - Relationship Type Specification added.
 - AI Contract v1 added.
 - Repository Bootstrap Template added under `templates/repository-template/`.
-- Repository Manifest added with current counts: 70 acts total, 13 full-text, 57 metadata-only.
+- Repository Manifest added with current counts: 73 acts total, 13 full-text, 60 metadata-only.
 
 ### Website
 
@@ -229,6 +230,8 @@ Metadata-only entries:
 - #219 — Site badges for full-text vs metadata-only acts.
 - #220 — Refresh cross-reference artifacts after the Legea 350/2001 reconciliation.
 - #223 — Resolve the Legea 10/1995 → HG 525/2013 graph edge and return graph to 0 pending.
+- #265 — Metadata-only: Ordin MAI 180/2022 fire authorization methodology.
+- #266 — Metadata-only: OUG 31/2025, amending Legea 350/2001 and Legea 50/1991.
 
 ## Next practical steps
 
