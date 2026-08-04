@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-08-02 (updated after PR #266).
+Last updated: 2026-08-04 (updated after PR #300).
 
 This page summarizes what has been completed so far in `constructii-legislatie-ro`.
 
@@ -26,7 +26,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - PROMPTS.md for reusable AI-assisted contribution prompts.
 - PR template with mandatory 6-field Evidence Footer.
 
-### Official text and metadata (73 acts)
+### Official text and metadata (100 acts)
 
 Full-text imports:
 
@@ -81,6 +81,14 @@ Metadata-only entries:
 - CI validates anchor presence, format, and no duplicates on every push.
 - Enables: `legi/lege-50-1991.md#art-7` as a stable deep link.
 
+### Current milestone
+
+- The repository reached the 100-act milestone after the metadata-only imports through PR #299.
+- PR #300 refreshes the root README/INDEX status blocks and generated manifest/health artifacts.
+- Current corpus: **100 acts, 13 full-text, 87 metadata-only**.
+- Current graph: **100 nodes, 157 confirmed edges, 0 needs_review edges**.
+- Current health: **100/100, 0 warnings**.
+
 ### Cross-reference graph
 
 - `scripts/detect-cross-references.mjs` scans official text for act references (Legea/HG/OUG/Ordin patterns).
@@ -89,7 +97,7 @@ Metadata-only entries:
 - Top cited: `lege-50-1991` (19×), `lege-10-1995` (8×), `lege-350-2001` (6×).
 - Output: `cross-references/relationships-auto.json` (aggregated) + `cross-references/relationships-diff.md` (diff vs existing `related_acts`).
 - Relationship graph review completed in PR #101 and PR #104; subsequent metadata imports keep `graph/graph.json` current.
-- Current graph snapshot after PR #266: **73 nodes, 122 confirmed edges, 0 needs_review edges**.
+- Current graph snapshot after PR #300: **100 nodes, 157 confirmed edges, 0 needs_review edges**.
 
 ### Changelog
 
