@@ -72,7 +72,7 @@ Next priority candidates:
 15. ISC governance starters — DONE for OG 63/2001 and HG 525/2013.
 16. NP 086-2005 — DONE as historical predecessor for P 118/2-2013.
 17. RTC 3-2022 — DONE as metadata-only ghid with MDLPA / Monitorul Oficial provenance.
-18. 100-act milestone — DONE after the metadata-only imports through PR #299; repository status refresh is tracked in PR #300.
+18. 100-act milestone — DONE after the metadata-only imports through PR #299; status refreshes completed in PRs #302 and #303.
 
 Each full-text import should include an import log.
 
@@ -85,7 +85,7 @@ Goal: make the repository useful as a knowledge graph.
 - Amending acts — schema support added.
 - Stable anchor conventions.
 - Provenance per relationship.
-- Graph review complete as of PR #104; current generated graph after subsequent imports and PR #300: 100 nodes, 157 confirmed edges, 0 needs_review edges.
+- Graph review complete as of PR #104; current generated graph after subsequent imports and PR #303: 100 nodes, 157 confirmed edges, 0 needs_review edges.
 
 ## Phase 3 — Public browsing
 

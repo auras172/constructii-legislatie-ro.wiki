@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-08-04 (updated after PR #300).
+Last updated: 2026-08-04 (updated after PR #303).
 
 This page summarizes what has been completed so far in `constructii-legislatie-ro`.
 
@@ -75,7 +75,7 @@ Metadata-only entries:
 
 ### Citation engine
 
-- **799 canonical `{#art-N}` anchors** added to all 13 full-text acts.
+- **879 canonical `{#art-N}` anchors** added to all 14 full-text acts.
 - Every anchor is within `OFFICIAL_TEXT_START` / `OFFICIAL_TEXT_END` blocks only.
 - `citations/citation-index.json` — machine-readable registry: slug → article → anchor + line number.
 - CI validates anchor presence, format, and no duplicates on every push.
@@ -84,8 +84,8 @@ Metadata-only entries:
 ### Current milestone
 
 - The repository reached the 100-act milestone after the metadata-only imports through PR #299.
-- PR #300 refreshes the root README/INDEX status blocks and generated manifest/health artifacts.
-- Current corpus: **100 acts, 13 full-text, 87 metadata-only**.
+- PR #301 added the full official text for Ordin ANRE 59/2013; PR #303 aligns the root README/INDEX status blocks.
+- Current corpus: **100 acts, 14 full-text, 86 metadata-only**.
 - Current graph: **100 nodes, 157 confirmed edges, 0 needs_review edges**.
 - Current health: **100/100, 0 warnings**.
 
@@ -97,7 +97,7 @@ Metadata-only entries:
 - Top cited: `lege-50-1991` (19×), `lege-10-1995` (8×), `lege-350-2001` (6×).
 - Output: `cross-references/relationships-auto.json` (aggregated) + `cross-references/relationships-diff.md` (diff vs existing `related_acts`).
 - Relationship graph review completed in PR #101 and PR #104; subsequent metadata imports keep `graph/graph.json` current.
-- Current graph snapshot after PR #300: **100 nodes, 157 confirmed edges, 0 needs_review edges**.
+- Current graph snapshot after PR #303: **100 nodes, 157 confirmed edges, 0 needs_review edges**.
 
 ### Changelog
 
@@ -133,7 +133,7 @@ Metadata-only entries:
 - Relationship Type Specification added.
 - AI Contract v1 added.
 - Repository Bootstrap Template added under `templates/repository-template/`.
-- Repository Manifest added with current counts: 73 acts total, 13 full-text, 60 metadata-only.
+- Repository Manifest added with current counts: 100 acts total, 14 full-text, 86 metadata-only.
 
 ### Website
 
