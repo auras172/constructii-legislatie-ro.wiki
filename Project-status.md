@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-08-04 (updated after PR #303).
+Last updated: 2026-08-05 (updated after PR #311).
 
 This page summarizes what has been completed so far in `constructii-legislatie-ro`.
 
@@ -26,7 +26,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - PROMPTS.md for reusable AI-assisted contribution prompts.
 - PR template with mandatory 6-field Evidence Footer.
 
-### Official text and metadata (100 acts)
+### Official text and metadata (105 acts)
 
 Full-text imports:
 
@@ -45,6 +45,7 @@ Full-text imports:
 | HG 300/2006 | munca | 73 |
 | Legea 481/2004 | incendiu | 82 |
 | OUG 21/2004 | incendiu | 47 |
+| Ghid RTC 13-2024 | calitate beton | 2 |
 
 Metadata-only entries:
 
@@ -56,6 +57,8 @@ Metadata-only entries:
 - NP 086-2005 (instalații automate de stingere incendiu, metadata only; abrogat de P 118/2-2013)
 - Mc 001-2022 (performanță energetică clădiri / nZEB)
 - RTC 3-2022 (ghid nZEB / soluții tehnice pentru performanță energetică, metadata only)
+- RTC 7-2022 (ghid pentru prevenirea și controlul radonului în clădiri noi, metadata only)
+- RTC 8-2022 (ghid BIM pentru managementul și monitorizarea informațiilor, metadata only)
 - Normativ P 130-2025 (urmărire comportare exploatare)
 - Normativ P 100-1/2013 (Cod de proiectare seismică — clădiri noi)
 - NP 133-2022 (alimentare apă și canalizare, 3 volume — Vol. I–III; în vigoare feb. 2023)
@@ -75,7 +78,7 @@ Metadata-only entries:
 
 ### Citation engine
 
-- **879 canonical `{#art-N}` anchors** added to all 14 full-text acts.
+- **881 canonical `{#art-N}` anchors** added to all 15 full-text acts.
 - Every anchor is within `OFFICIAL_TEXT_START` / `OFFICIAL_TEXT_END` blocks only.
 - `citations/citation-index.json` — machine-readable registry: slug → article → anchor + line number.
 - CI validates anchor presence, format, and no duplicates on every push.
@@ -83,21 +86,21 @@ Metadata-only entries:
 
 ### Current milestone
 
-- The repository reached the 100-act milestone after the metadata-only imports through PR #299.
-- PR #301 added the full official text for Ordin ANRE 59/2013; PR #303 aligns the root README/INDEX status blocks.
-- Current corpus: **100 acts, 14 full-text, 86 metadata-only**.
-- Current graph: **100 nodes, 157 confirmed edges, 0 needs_review edges**.
+- The repository passed the 100-act milestone after the metadata-only imports through PR #299.
+- PR #301 added the full official text for Ordin ANRE 59/2013; PR #308 added RTC 8-2022; PR #310 added the full official text for RTC 13-2024; PR #311 added RTC 7-2022.
+- Current corpus: **105 acts, 15 full-text, 90 metadata-only**.
+- Current graph: **105 nodes, 162 confirmed edges, 0 needs_review edges**.
 - Current health: **100/100, 0 warnings**.
 
 ### Cross-reference graph
 
 - `scripts/detect-cross-references.mjs` scans official text for act references (Legea/HG/OUG/Ordin patterns).
-- **293 references found** across 13 source acts.
+- **293 references found** across 15 source acts.
 - **46 resolved** to known slugs in the repo; 247 point to acts not yet imported.
 - Top cited: `lege-50-1991` (19×), `lege-10-1995` (8×), `lege-350-2001` (6×).
 - Output: `cross-references/relationships-auto.json` (aggregated) + `cross-references/relationships-diff.md` (diff vs existing `related_acts`).
 - Relationship graph review completed in PR #101 and PR #104; subsequent metadata imports keep `graph/graph.json` current.
-- Current graph snapshot after PR #303: **100 nodes, 157 confirmed edges, 0 needs_review edges**.
+- Current graph snapshot after PR #311: **105 nodes, 162 confirmed edges, 0 needs_review edges**.
 
 ### Changelog
 
@@ -133,7 +136,7 @@ Metadata-only entries:
 - Relationship Type Specification added.
 - AI Contract v1 added.
 - Repository Bootstrap Template added under `templates/repository-template/`.
-- Repository Manifest added with current counts: 100 acts total, 14 full-text, 86 metadata-only.
+- Repository Manifest added with current counts: 105 acts total, 15 full-text, 90 metadata-only.
 
 ### Website
 
