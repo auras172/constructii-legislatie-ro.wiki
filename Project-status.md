@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-08-05 (updated after PR #311).
+Last updated: 2026-08-09 (updated after PR #332).
 
 This page summarizes what has been completed so far in `constructii-legislatie-ro`.
 
@@ -26,7 +26,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - PROMPTS.md for reusable AI-assisted contribution prompts.
 - PR template with mandatory 6-field Evidence Footer.
 
-### Official text and metadata (105 acts)
+### Official text and metadata (119 acts)
 
 Full-text imports:
 
@@ -88,8 +88,8 @@ Metadata-only entries:
 
 - The repository passed the 100-act milestone after the metadata-only imports through PR #299.
 - PR #301 added the full official text for Ordin ANRE 59/2013; PR #308 added RTC 8-2022; PR #310 added the full official text for RTC 13-2024; PR #311 added RTC 7-2022.
-- Current corpus: **105 acts, 15 full-text, 90 metadata-only**.
-- Current graph: **105 nodes, 162 confirmed edges, 0 needs_review edges**.
+- Current corpus: **119 acts, 15 full-text, 104 metadata-only**.
+- Current graph: **119 nodes, 190 confirmed edges, 0 needs_review edges**.
 - Current health: **100/100, 0 warnings**.
 
 ### Cross-reference graph
@@ -100,7 +100,7 @@ Metadata-only entries:
 - Top cited: `lege-50-1991` (19×), `lege-10-1995` (8×), `lege-350-2001` (6×).
 - Output: `cross-references/relationships-auto.json` (aggregated) + `cross-references/relationships-diff.md` (diff vs existing `related_acts`).
 - Relationship graph review completed in PR #101 and PR #104; subsequent metadata imports keep `graph/graph.json` current.
-- Current graph snapshot after PR #311: **105 nodes, 162 confirmed edges, 0 needs_review edges**.
+- Current graph snapshot after PR #332: **119 nodes, 190 confirmed edges, 0 needs_review edges**.
 
 ### Changelog
 
@@ -136,7 +136,7 @@ Metadata-only entries:
 - Relationship Type Specification added.
 - AI Contract v1 added.
 - Repository Bootstrap Template added under `templates/repository-template/`.
-- Repository Manifest added with current counts: 105 acts total, 15 full-text, 90 metadata-only.
+- Repository Manifest added with current counts: 119 acts total, 15 full-text, 104 metadata-only.
 
 ### Website
 
