@@ -26,7 +26,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - PROMPTS.md for reusable AI-assisted contribution prompts.
 - PR template with mandatory 6-field Evidence Footer.
 
-### Official text and metadata (131 acts)
+### Official text and metadata (141 acts)
 
 Full-text imports:
 
@@ -88,8 +88,8 @@ Metadata-only entries:
 
 - The repository passed the 100-act milestone after the metadata-only imports through PR #299.
 - PR #301 added the full official text for Ordin ANRE 59/2013; PR #308 added RTC 8-2022; PR #310 added the full official text for RTC 13-2024; PR #311 added RTC 7-2022.
-- Current corpus: **131 acts, 15 full-text, 116 metadata-only**.
-- Current graph: **131 nodes, 209 confirmed edges, 0 needs_review edges**.
+- Current corpus: **141 acts, 15 full-text, 126 metadata-only**.
+- Current graph: **141 nodes, 223 confirmed edges, 0 needs_review edges**.
 - Current health: **100/100, 0 warnings**.
 
 ### Cross-reference graph
@@ -100,7 +100,7 @@ Metadata-only entries:
 - Top cited: `lege-50-1991` (19×), `lege-10-1995` (8×), `lege-350-2001` (6×).
 - Output: `cross-references/relationships-auto.json` (aggregated) + `cross-references/relationships-diff.md` (diff vs existing `related_acts`).
 - Relationship graph review completed in PR #101 and PR #104; subsequent metadata imports keep `graph/graph.json` current.
-- Current graph snapshot after PR #348: **131 nodes, 209 confirmed edges, 0 needs_review edges**.
+- Current graph snapshot after PR #360: **141 nodes, 223 confirmed edges, 0 needs_review edges**.
 
 ### Changelog
 
@@ -121,7 +121,7 @@ Metadata-only entries:
 - `ocki-manifest.json` added as the machine-readable repository entry point.
 - Manifest generator added and guarded so counts are derived from `acts[]` and validated before write.
 - Validation scripts: `validate-metadata.mjs`, `check-markdown-hygiene.mjs`, `check-metadata-parity.mjs`, `check-official-text-integrity.mjs`, `validate-citation-anchors.mjs`, `generate-manifest.mjs`.
-- Import logs are generated for the current full-text and metadata-only corpus; the manifest currently reports 15 full-text acts and 116 metadata-only acts.
+- Import logs are generated for the current full-text and metadata-only corpus; the manifest currently reports 15 full-text acts and 126 metadata-only acts.
 - `scripts/audit-source-url.mjs` added as a safe source-audit helper; it verifies official URL availability and hashes fetched bodies without importing legal text.
 - `scripts/hash-official-text.mjs` and the extended official text integrity checker validate recorded hashes for all 13 imported official-text blocks.
 - Anchor convention documented in `docs/anchor-convention.md`.
@@ -136,7 +136,7 @@ Metadata-only entries:
 - Relationship Type Specification added.
 - AI Contract v1 added.
 - Repository Bootstrap Template added under `templates/repository-template/`.
-- Repository Manifest added with current counts: 131 acts total, 15 full-text, 116 metadata-only.
+- Repository Manifest records the current counts: 141 acts total, 15 full-text, 126 metadata-only.
 
 ### Website
 

@@ -4,9 +4,9 @@ This page lists all construction-related acts tracked by the repository.
 
 The wiki is an overview only. The repository metadata files (`metadata/acts/*.json`) are the source of truth for machine-readable fields. The `INDEX.md` at the repo root is the canonical status matrix.
 
-**Summary: 131 acts — 15 full-text + 116 metadata-only · 881 article anchors**
+**Summary: 141 acts — 15 full-text + 126 metadata-only · 881 article anchors**
 
-**Current repository snapshot (2026-08-09): 131 acts, 15 full-text, 116 metadata-only, 209 confirmed graph relationships, 0 needs_review, health 100/100.** The repository `INDEX.md`, `metadata/acts/`, and generated reports remain the canonical complete list; this page is a human-readable overview and may omit newer metadata-only entries.
+**Current repository snapshot (2026-08-10): 141 acts, 15 full-text, 126 metadata-only, 223 confirmed graph relationships, 0 needs_review, health 100/100.** The repository `INDEX.md`, `metadata/acts/`, and generated reports remain the canonical complete list; this page is a human-readable overview and may omit newer metadata-only entries.
 
 ## Full-text imports
 
@@ -392,7 +392,7 @@ The citation index is at `citations/citation-index.json` — 881 anchors across 
 
 Auto-detected references between acts are in `cross-references/`. Use `relationships-diff.md` to see which `related_acts` fields in metadata may need updating.
 
-Current graph snapshot after PR #348: 131 nodes, 209 confirmed edges, 0 needs_review edges.
+Current graph snapshot after PR #360: 141 nodes, 223 confirmed edges, 0 needs_review edges.
 
 ## Import policy
 
