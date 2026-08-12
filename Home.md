@@ -14,20 +14,20 @@ The project keeps construction-related Romanian legal references in a Git-friend
 - JSON metadata for machine-readable indexing.
 - Import logs for provenance.
 - Git history for diffs and review.
-- Citation engine with canonical `#art-N` anchors for every article.
+- Citation engine with canonical `#art-N`, `#pct-N`, and `#anexa-N` anchors for articles, technical provisions, and annexes.
 - Auto-detected cross-reference graph between acts.
 - A small static website for browsing.
 
 ## Current status (2026-08-09)
 
-- **153 acts tracked** — 15 full official-source text imports + 138 metadata-only entries.
-- **881 canonical article anchors** across all full-text acts (`#art-N` format, linkable directly).
+- **167 acts tracked** — 18 full official-source text imports + 149 metadata-only entries.
+- **2,288 canonical anchors** across all full-text acts (`#art-N`, `#pct-N`, and `#anexa-N` formats, linkable directly).
 - **Citation index** in `citations/citation-index.json` — every article mapped to its anchor and line number.
-- **Knowledge graph** in `graph/` — 153 nodes, 254 confirmed edges, 0 needs_review edges.
+- **Knowledge graph** in `graph/` — 167 nodes, 281 confirmed edges, 0 needs_review edges.
 - **Changelog** auto-generated from git history in `CHANGELOG.md` and `reports/changelog.json`.
 - **Repository health dashboard** in `reports/repository-health.md` — score 100/100, 0 warnings.
 - **OCKI layer** — repository specification, knowledge graph specification, relationship specification, AI Contract, repository manifest, and bootstrap template are now in the repo.
-- **Machine-readable entry point** — `ocki-manifest.json` records 153 acts total, 15 full-text imports, and 138 metadata-only entries.
+- **Machine-readable entry point** — `ocki-manifest.json` records 167 acts total, 18 full-text imports, and 149 metadata-only entries.
 - Metadata schema v2 with relationship fields between acts.
 - Import logs record source/provenance for all imports.
 - CI validates metadata, Markdown hygiene, metadata/frontmatter parity, official text integrity, source URL availability, citation anchors, manifest generation, and health report.

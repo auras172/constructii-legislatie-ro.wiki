@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-08-11 (updated after PR #374).
+Last updated: 2026-08-13 (updated after PRs #392, #393, #394, and #395).
 
 This page summarizes what has been completed so far in `constructii-legislatie-ro`.
 
@@ -26,7 +26,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - PROMPTS.md for reusable AI-assisted contribution prompts.
 - PR template with mandatory 6-field Evidence Footer.
 
-### Official text and metadata (153 acts)
+### Official text and metadata (167 acts)
 
 Full-text imports:
 
@@ -78,9 +78,9 @@ Metadata-only entries:
 
 ### Citation engine
 
-- **881 canonical `{#art-N}` anchors** added to all 15 full-text acts.
+- **2,288 canonical `{#art-N}`, `{#pct-N}`, and `{#anexa-N}` anchors** added to all 18 full-text acts.
 - Every anchor is within `OFFICIAL_TEXT_START` / `OFFICIAL_TEXT_END` blocks only.
-- `citations/citation-index.json` — machine-readable registry: slug → article → anchor + line number.
+- `citations/citation-index.json` — machine-readable registry: slug → article/provision/annex → anchor + line number.
 - CI validates anchor presence, format, and no duplicates on every push.
 - Enables: `legi/lege-50-1991.md#art-7` as a stable deep link.
 
@@ -88,8 +88,8 @@ Metadata-only entries:
 
 - The repository passed the 100-act milestone after the metadata-only imports through PR #299.
 - PR #301 added the full official text for Ordin ANRE 59/2013; PR #308 added RTC 8-2022; PR #310 added the full official text for RTC 13-2024; PR #311 added RTC 7-2022.
-- Current corpus: **153 acts, 15 full-text, 138 metadata-only**.
-- Current graph: **153 nodes, 254 confirmed edges, 0 needs_review edges**.
+- Current corpus: **167 acts, 18 full-text, 149 metadata-only**.
+- Current graph: **167 nodes, 281 confirmed edges, 0 needs_review edges**.
 - Current health: **100/100, 0 warnings**.
 
 ### Cross-reference graph
@@ -100,7 +100,7 @@ Metadata-only entries:
 - Top cited: `lege-50-1991` (19×), `lege-10-1995` (8×), `lege-350-2001` (6×).
 - Output: `cross-references/relationships-auto.json` (aggregated) + `cross-references/relationships-diff.md` (diff vs existing `related_acts`).
 - Relationship graph review completed in PR #101 and PR #104; subsequent metadata imports keep `graph/graph.json` current.
-- Current graph snapshot after PR #374: **153 nodes, 254 confirmed edges, 0 needs_review edges**.
+- Current graph snapshot after PR #395: **167 nodes, 281 confirmed edges, 0 needs_review edges**.
 
 ### Changelog
 
@@ -136,7 +136,7 @@ Metadata-only entries:
 - Relationship Type Specification added.
 - AI Contract v1 added.
 - Repository Bootstrap Template added under `templates/repository-template/`.
-- Repository Manifest records the current counts: 153 acts total, 15 full-text, 138 metadata-only.
+- Repository Manifest records the current counts: 167 acts total, 18 full-text, 149 metadata-only.
 
 ### Website
 
