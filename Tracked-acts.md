@@ -4,11 +4,11 @@ This page lists all construction-related acts tracked by the repository.
 
 The wiki is an overview only. The repository metadata files (`metadata/acts/*.json`) are the source of truth for machine-readable fields. The `INDEX.md` at the repo root is the canonical status matrix.
 
-**Summary: 178 acts — 31 full-text + 147 metadata-only · 2,288 article/provision/annex anchors**
+**Summary: 200 acts — 50 full-text + 150 metadata-only · 11,906 article/provision/annex anchors**
 
-**Current repository snapshot (2026-08-15): 178 acts, 31 full-text, 147 metadata-only, 312 confirmed graph relationships, 0 needs_review, health 100/100.** The repository `INDEX.md`, `metadata/acts/`, and generated reports remain the canonical complete list; this page is a human-readable overview and may omit newer metadata-only entries.
+**Current repository snapshot (2026-08-15): 200 acts, 50 full-text, 150 metadata-only, 375 confirmed graph relationships, 0 needs_review, health 100/100.** The repository `INDEX.md`, `metadata/acts/`, and generated reports remain the canonical complete list; this page is a human-readable overview and may omit newer metadata-only entries.
 
-Recent full-text additions on `main`: NP 015-2022 (#425), NP 24-2022 (#427), and NE 012/1-2022 (#429), following the P 130-2025, I 7-2011, and I 9-2022 imports.
+Recent full-text additions on `main`: HG 808/2005 (#477), HG 862/2016 (#478), HG 90/2008 (#479), HG 1236/2012 (#480), HG 272/1994 (#481), HG 172/2024 (#482), GM 010-2000 (#483), RTC 11-2022 (#484), RTC 6-2022 (#485), and RTC 7-2022 (#486). The 50-full-text milestone was completed by #486; #487 brought the corpus to 200 acts.
 
 ## Full-text imports
 
@@ -388,13 +388,13 @@ legi/lege-10-1995.md#art-22
 legi/hg-343-2017.md#art-3
 ```
 
-The citation index is at `citations/citation-index.json` — 2,288 anchors across 18 acts, including article, provision, and annex anchors.
+The citation index is at `citations/citation-index.json` — 11,906 anchors across 50 full-text acts, including article, provision, and annex anchors.
 
 ## Cross-reference graph
 
 Auto-detected references between acts are in `cross-references/`. Use `relationships-diff.md` to see which `related_acts` fields in metadata may need updating.
 
-Current graph snapshot after PR #430: 178 nodes, 312 confirmed edges, 0 needs_review edges.
+Current graph snapshot after PR #487: 200 nodes, 375 confirmed edges, 0 needs_review edges.
 
 ## Import policy
 
