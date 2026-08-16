@@ -147,7 +147,7 @@ PR #407 for NP 074-2022 is merged and included in the current `main` snapshot.
 - Validation scripts: `validate-metadata.mjs`, `check-markdown-hygiene.mjs`, `check-metadata-parity.mjs`, `check-official-text-integrity.mjs`, `validate-citation-anchors.mjs`, `generate-manifest.mjs`.
 - Import logs are generated for the current full-text and metadata-only corpus; the manifest currently reports 50 full-text acts and 174 metadata-only acts.
 - `scripts/audit-source-url.mjs` added as a safe source-audit helper; it verifies official URL availability and hashes fetched bodies without importing legal text.
-- `scripts/hash-official-text.mjs` and the extended official text integrity checker validate recorded hashes for all 31 imported official-text blocks.
+- `scripts/hash-official-text.mjs` and the extended official text integrity checker validate recorded hashes for all 50 imported official-text blocks.
 - Anchor convention documented in `docs/anchor-convention.md`.
 - Metadata model documented.
 - README documents the Verified Excerpts vs Generated Output boundary for future search/RAG workflows.
