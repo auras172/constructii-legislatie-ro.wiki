@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-08-15 (live snapshot after merged PR #487).
+Last updated: 2026-08-16 (live snapshot after merged PR #521).
 
 This page summarizes what has been completed so far in `constructii-legislatie-ro`.
 
@@ -26,7 +26,7 @@ The GitHub repository remains the source of truth. This wiki is a human-readable
 - PROMPTS.md for reusable AI-assisted contribution prompts.
 - PR template with mandatory 6-field Evidence Footer.
 
-### Official text and metadata (200 acts)
+### Official text and metadata (224 acts; representative full-text list below)
 
 Full-text imports:
 
@@ -78,13 +78,15 @@ Metadata-only entries:
 
 ### Citation engine
 
-- **11,906 canonical `{#art-N}`, `{#pct-N}`, and `{#anexa-N}` anchors** added to all 50 full-text acts.
+- **2,727 canonical `{#art-N}`, `{#pct-N}`, and `{#anexa-N}` anchors** added to all 50 full-text acts.
 - Every anchor is within `OFFICIAL_TEXT_START` / `OFFICIAL_TEXT_END` blocks only.
 - `citations/citation-index.json` — machine-readable registry: slug → article/provision/annex → anchor + line number.
 - CI validates anchor presence, format, and no duplicates on every push.
 - Enables: `legi/lege-50-1991.md#art-7` as a stable deep link.
 
 ### Recent deliveries
+
+Current merged metadata deliveries include PRs #508–#521: Legea 255/2010, Legea 98/2016, HG 395/2016, Legea 114/1996, Legea 196/2018, Legea 152/1998, Legea 121/2014, Legea 33/1994, Ordinul MDRT 1530/2012 / CR 0-2012, Ordinul MDRT 1655/2012 / CR 1-1-3/2012, Ordinul MDRT 1751/2012 / CR 1-1-4/2012, Ordinul MDRT 2690/2010 / NP 122:2010, Ordinul MTCT 2055/2005 / C 107-2005 și Ordinul MDRT 2513/2010.
 
 - #477 — HG 808/2005 full-text.
 - #478 — HG 862/2016 full-text.
@@ -110,19 +112,19 @@ PR #407 for NP 074-2022 is merged and included in the current `main` snapshot.
 
 - The repository passed the 100-act milestone after the metadata-only imports through PR #299.
 - PR #301 added the full official text for Ordin ANRE 59/2013; PR #308 added RTC 8-2022; PR #310 added the full official text for RTC 13-2024; PR #311 added RTC 7-2022.
-- Current corpus: **200 acts, 50 full-text, 150 metadata-only**.
-- Current graph: **200 nodes, 375 confirmed edges, 0 needs_review edges**.
+- Current corpus: **224 acts, 50 full-text, 174 metadata-only**.
+- Current graph: **224 nodes, 412 confirmed edges, 0 needs_review edges**.
 - Current health: **100/100, 0 warnings**.
 
 ### Cross-reference graph
 
 - `scripts/detect-cross-references.mjs` scans official text for act references (Legea/HG/OUG/Ordin patterns).
-- **175 auto-detected references** are recorded in the current manifest.
-- **19 resolved cross-references** are recorded in the current manifest; the remainder stay outside the confirmed graph until explicitly verified.
+- **314 auto-detected references** are recorded in the current manifest.
+- **81 resolved cross-references** are recorded in the current manifest; the remainder stay outside the confirmed graph until explicitly verified.
 - Top cited: `lege-50-1991` (19×), `lege-10-1995` (8×), `lege-350-2001` (6×).
 - Output: `cross-references/relationships-auto.json` (aggregated) + `cross-references/relationships-diff.md` (diff vs existing `related_acts`).
 - Relationship graph review completed in PR #101 and PR #104; subsequent metadata imports keep `graph/graph.json` current.
-- Current graph snapshot after PR #487: **200 nodes, 375 confirmed edges, 0 needs_review edges**.
+- Current graph snapshot after PR #521: **224 nodes, 412 confirmed edges, 0 needs_review edges**.
 
 ### Changelog
 
@@ -143,7 +145,7 @@ PR #407 for NP 074-2022 is merged and included in the current `main` snapshot.
 - `ocki-manifest.json` added as the machine-readable repository entry point.
 - Manifest generator added and guarded so counts are derived from `acts[]` and validated before write.
 - Validation scripts: `validate-metadata.mjs`, `check-markdown-hygiene.mjs`, `check-metadata-parity.mjs`, `check-official-text-integrity.mjs`, `validate-citation-anchors.mjs`, `generate-manifest.mjs`.
-- Import logs are generated for the current full-text and metadata-only corpus; the manifest currently reports 50 full-text acts and 150 metadata-only acts.
+- Import logs are generated for the current full-text and metadata-only corpus; the manifest currently reports 50 full-text acts and 174 metadata-only acts.
 - `scripts/audit-source-url.mjs` added as a safe source-audit helper; it verifies official URL availability and hashes fetched bodies without importing legal text.
 - `scripts/hash-official-text.mjs` and the extended official text integrity checker validate recorded hashes for all 31 imported official-text blocks.
 - Anchor convention documented in `docs/anchor-convention.md`.
@@ -158,7 +160,7 @@ PR #407 for NP 074-2022 is merged and included in the current `main` snapshot.
 - Relationship Type Specification added.
 - AI Contract v1 added.
 - Repository Bootstrap Template added under `templates/repository-template/`.
-- Repository Manifest records the current counts: 200 acts total, 50 full-text, 150 metadata-only.
+- Repository Manifest records the current counts: 224 acts total, 50 full-text, 174 metadata-only.
 
 ### Website
 

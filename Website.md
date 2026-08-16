@@ -3,8 +3,10 @@
 The repository includes a small static website under:
 
 ```text
-site/https://constructii-legislatie-mr0fgj81f-auras172s-org.vercel.app/about/
+site/
 ```
+
+Public deployment: <https://constructii-legislatie-ro.vercel.app/>
 
 It is built with Next.js App Router and static export.
 

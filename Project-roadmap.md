@@ -76,6 +76,12 @@ Next priority candidates:
 
 Each full-text import should include an import log.
 
+## Current snapshot (2026-08-16)
+
+- 224 acts tracked: 50 full-text and 174 metadata-only.
+- 224 graph nodes, 412 confirmed relationships, 0 `needs_review`.
+- Health 100/100; continue source-backed imports one focused PR at a time.
+
 ## Phase 2 — Relationship graph
 
 Goal: make the repository useful as a knowledge graph.
@@ -85,7 +91,7 @@ Goal: make the repository useful as a knowledge graph.
 - Amending acts — schema support added.
 - Stable anchor conventions.
 - Provenance per relationship.
-- Graph review complete as of PR #104; current generated graph after subsequent imports and PR #374: 153 nodes, 254 confirmed edges, 0 needs_review edges.
+- Graph review complete as of PR #104; current generated graph after subsequent imports and PR #521: 224 nodes, 412 confirmed edges, 0 needs_review edges.
 
 ## Phase 3 — Public browsing
 
