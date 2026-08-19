@@ -4,11 +4,11 @@ This page lists all construction-related acts tracked by the repository.
 
 The wiki is an overview only. The repository metadata files (`metadata/acts/*.json`) are the source of truth for machine-readable fields. The `INDEX.md` at the repo root is the canonical status matrix.
 
-**Summary: 224 acts — 50 full-text + 174 metadata-only · 2,727 article/provision/annex anchors**
+**Summary: 237 acts — 50 full-text + 187 metadata-only · 2,727 article/provision/annex anchors**
 
-**Current repository snapshot (2026-08-16): 224 acts, 50 full-text, 174 metadata-only, 412 confirmed graph relationships, 0 needs_review, health 100/100.** The repository `INDEX.md`, `metadata/acts/`, and generated reports remain the canonical complete list; this page is a human-readable overview and may omit newer metadata-only entries.
+**Current repository snapshot (2026-08-19): 237 acts, 50 full-text, 187 metadata-only, 432 confirmed graph relationships, 0 needs_review, health 100/100.** The repository `INDEX.md`, `metadata/acts/`, and generated reports remain the canonical complete list; this page is a human-readable overview and may omit newer metadata-only entries.
 
-Recent merged additions on `main`: Legea 255/2010 (#508), Legea 98/2016 (#509), HG 395/2016 (#510), Legea 114/1996 (#511), Legea 196/2018 (#512), Legea 152/1998 (#513), Legea 121/2014 (#514), Legea 33/1994 (#515), Ordinul MDRT 1530/2012 / CR 0-2012 (#516), Ordinul MDRT 1655/2012 / CR 1-1-3/2012 (#517), Ordinul MDRT 1751/2012 / CR 1-1-4/2012 (#518), Ordinul MDRT 2690/2010 / NP 122:2010 (#519), Ordinul MTCT 2055/2005 / C 107-2005 (#520) și Ordinul MDRT 2513/2010 (#521). The 50-full-text milestone remains complete; the corpus now contains 224 acts.
+Recent merged additions on `main` include the 13 acts reconciled after the 224-act snapshot: Ordinul comun MTI/MDLPA 285/412/2026, Ordinul MTI/MDLPA 6970/1779/2017, Ordinul MTI/MDLPA 970/873/2023, OUG 148/2024, OUG 17/2026, OUG 195/2005, OUG 21/2004, OUG 26/2022, OUG 31/2025, OUG 46/2015, OUG 52/2025, OUG 6/2018 și OUG 87/2025. The 50-full-text milestone remains complete; the corpus now contains 237 acts.
 
 ## Full-text imports
 
@@ -394,7 +394,7 @@ The citation index is at `citations/citation-index.json` — 2,727 anchors acros
 
 Auto-detected references between acts are in `cross-references/`. Use `relationships-diff.md` to see which `related_acts` fields in metadata may need updating.
 
-Current graph snapshot after PR #521: 224 nodes, 412 confirmed edges, 0 needs_review edges.
+Current graph snapshot at legal `origin/main` `346f048`: 237 nodes, 432 confirmed edges, 0 needs_review edges.
 
 ## Import policy
 
