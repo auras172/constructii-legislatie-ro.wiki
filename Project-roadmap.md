@@ -76,10 +76,10 @@ Next priority candidates:
 
 Each full-text import should include an import log.
 
-## Current snapshot (2026-08-19)
+## Current snapshot (2026-08-22)
 
-- 237 acts tracked: 50 full-text and 187 metadata-only.
-- 237 graph nodes, 432 confirmed relationships, 0 `needs_review`.
+- 247 acts tracked: 50 full-text and 197 metadata-only.
+- 247 graph nodes, 447 confirmed relationships, 0 `needs_review`.
 - Health 100/100; continue source-backed imports one focused PR at a time.
 
 ## Phase 2 — Relationship graph
