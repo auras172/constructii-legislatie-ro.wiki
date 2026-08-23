@@ -18,16 +18,16 @@ The project keeps construction-related Romanian legal references in a Git-friend
 - Auto-detected cross-reference graph between acts.
 - A small static website for browsing.
 
-## Current status (2026-08-22)
+## Current status (2026-08-23)
 
-- **247 acts tracked** — 50 full official-source text imports + 197 metadata-only entries.
+- **256 acts tracked** — 50 full official-source text imports + 206 metadata-only entries.
 - **2,727 canonical anchors** across all full-text acts (`#art-N`, `#pct-N`, and `#anexa-N` formats, linkable directly).
 - **Citation index** in `citations/citation-index.json` — every article mapped to its anchor and line number.
-- **Knowledge graph** in `graph/` — 247 nodes, 447 confirmed edges, 0 needs_review edges.
+- **Knowledge graph** in `graph/` — 256 nodes, 480 confirmed edges, 0 needs_review edges.
 - **Changelog** auto-generated from git history in `CHANGELOG.md` and `reports/changelog.json`.
 - **Repository health dashboard** in `reports/repository-health.md` — score 100/100, 0 warnings.
 - **OCKI layer** — repository specification, knowledge graph specification, relationship specification, AI Contract, repository manifest, and bootstrap template are now in the repo.
-- **Machine-readable entry point** — `ocki-manifest.json` records 247 acts total, 50 full-text imports, and 197 metadata-only entries.
+- **Machine-readable entry point** — `ocki-manifest.json` records 256 acts total, 50 full-text imports, and 206 metadata-only entries.
 - Metadata schema v2 with relationship fields between acts.
 - Import logs record source/provenance for all imports.
 - CI validates metadata, Markdown hygiene, metadata/frontmatter parity, official text integrity, source URL availability, citation anchors, manifest generation, and health report.

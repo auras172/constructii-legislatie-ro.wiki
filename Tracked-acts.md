@@ -4,11 +4,11 @@ This page lists all construction-related acts tracked by the repository.
 
 The wiki is an overview only. The repository metadata files (`metadata/acts/*.json`) are the source of truth for machine-readable fields. The `INDEX.md` at the repo root is the canonical status matrix.
 
-**Summary: 247 acts — 50 full-text + 197 metadata-only · 2,727 article/provision/annex anchors**
+**Summary: 256 acts — 50 full-text + 206 metadata-only · 2,727 article/provision/annex anchors**
 
-**Current repository snapshot (2026-08-22): 247 acts, 50 full-text, 197 metadata-only, 447 confirmed graph relationships, 0 needs_review, health 100/100.** The repository `INDEX.md`, `metadata/acts/`, and generated reports remain the canonical complete list; this page is a human-readable overview and may omit newer metadata-only entries.
+**Current repository snapshot (2026-08-23): 256 acts, 50 full-text, 206 metadata-only, 480 confirmed graph relationships, 0 needs_review, health 100/100.** The repository `INDEX.md`, `metadata/acts/`, and generated reports remain the canonical complete list; this page is a human-readable overview and may omit newer metadata-only entries.
 
-Recent merged additions on `main` include HG 932/2007, OUG 140/2020, Legea 238/2024, HG 445/2009, HG 1076/2004, OUG 18/2009, Ordinul 456/2014, Legea 265/2006, Legea 231/2017 și Legea apelor 107/1996. The 50-full-text milestone remains complete; the corpus now contains 247 acts.
+Recent merged additions on `main` include OUG 49/2023, Ordinul MDLPA 1322/2023, Legea 55/2024, Ordinul MDLPA 566/2025, OUG 82/2025, Ordinul MDLPA 713/2026, OUG 52/2023, OUG 92/2024 și HG 856/2023. The 50-full-text milestone remains complete; the corpus now contains 256 acts.
 
 ## Full-text imports
 
