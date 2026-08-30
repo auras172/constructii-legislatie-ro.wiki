@@ -78,15 +78,15 @@ Each full-text import should include an import log.
 
 ## Current snapshot (2026-08-30)
 
-- 296 acts tracked
+- 297 acts tracked
 - 50 full-text imports
-- 246 metadata-only entries
-- 564 confirmed graph relationships
+- 247 metadata-only entries
+- 567 confirmed graph relationships
 - Health 100/100, 0 warnings, 0 needs_review
-- The current snapshot is `origin/main@66c768a`; PR #614 (HG 419/2018) remains open and is not counted until merged.
+- The current snapshot is `origin/main@ae0f7ec`; PR #614 (HG 419/2018) is merged and included.
 
-- 296 acts tracked: 50 full-text and 246 metadata-only.
-- 296 graph nodes, 564 confirmed relationships, 0 `needs_review`.
+- 297 acts tracked: 50 full-text and 247 metadata-only.
+- 297 graph nodes, 567 confirmed relationships, 0 `needs_review`.
 - Health 100/100; continue source-backed imports one focused PR at a time.
 
 ## Phase 2 — Relationship graph
@@ -98,7 +98,7 @@ Goal: make the repository useful as a knowledge graph.
 - Amending acts — schema support added.
 - Stable anchor conventions.
 - Provenance per relationship.
-- Graph review complete as of PR #104; current generated graph at legal `origin/main` `66c768a`: 296 nodes, 564 confirmed edges, 0 needs_review edges.
+- Graph review complete as of PR #104; current generated graph at legal `origin/main` `ae0f7ec`: 297 nodes, 567 confirmed edges, 0 needs_review edges.
 
 ## Phase 3 — Public browsing
 

@@ -4,11 +4,11 @@ This page lists all construction-related acts tracked by the repository.
 
 The wiki is an overview only. The repository metadata files (`metadata/acts/*.json`) are the source of truth for machine-readable fields. The `INDEX.md` at the repo root is the canonical status matrix.
 
-**Summary: 296 acts — 50 full-text + 246 metadata-only · 2,727 article/provision/annex anchors**
+**Summary: 297 acts — 50 full-text + 247 metadata-only · 2,727 article/provision/annex anchors**
 
-**Current repository snapshot (2026-08-30): 296 acts, 50 full-text, 246 metadata-only, 564 confirmed graph relationships, 0 needs_review, health 100/100.** The repository `INDEX.md`, `metadata/acts/`, and generated reports remain the canonical complete list; this page is a human-readable overview.
+**Current repository snapshot (2026-08-30): 297 acts, 50 full-text, 247 metadata-only, 567 confirmed graph relationships, 0 needs_review, health 100/100.** The repository `INDEX.md`, `metadata/acts/`, and generated reports remain the canonical complete list; this page is a human-readable overview.
 
-Recent merged additions on `main` include the ConstructPlus chain, OUG 82/2025, the 2024–2026 MDLPA/MTI acts, HG 394/2016, HG 485/2020, HG 336/2023 and the historical procurement acts through OUG 34/2006. The 50-full-text milestone remains complete; the corpus now contains 296 acts. PR #614 for HG 419/2018 is open and is not included in this snapshot.
+Recent merged additions on `main` include the ConstructPlus chain, OUG 82/2025, the 2024–2026 MDLPA/MTI acts, HG 394/2016, HG 485/2020, HG 336/2023, HG 419/2018 and the historical procurement acts through OUG 34/2006. The 50-full-text milestone remains complete; the corpus now contains 297 acts.
 
 ## Full-text imports
 
@@ -394,7 +394,7 @@ The citation index is at `citations/citation-index.json` — 2,727 anchors acros
 
 Auto-detected references between acts are in `cross-references/`. Use `relationships-diff.md` to see which `related_acts` fields in metadata may need updating.
 
-Current graph snapshot at legal `origin/main` `66c768a`: 296 nodes, 564 confirmed edges, 0 needs_review edges.
+Current graph snapshot at legal `origin/main` `ae0f7ec`: 297 nodes, 567 confirmed edges, 0 needs_review edges.
 
 ## Import policy
 
