@@ -1,14 +1,14 @@
 # Tracked acts
 
-This page lists all construction-related acts tracked by the repository.
+This wiki page is an overview, not the complete current list. The generated repository inventory refresh is pending in [PR #660](https://github.com/auras172/constructii-legislatie-ro/pull/660); until it merges, use `metadata/acts/*.json` and the manifest at the pinned main snapshot for per-act state.
 
-The wiki is an overview only. The repository metadata files (`metadata/acts/*.json`) are the source of truth for machine-readable fields. The `INDEX.md` at the repo root is the canonical status matrix.
+The wiki is an overview only. The repository metadata files (`metadata/acts/*.json`) are the source of truth for machine-readable fields. The generated `docs/act-inventory.md` is the canonical complete per-act list; `INDEX.md` provides the current snapshot and navigation.
 
-**Summary: 297 acts — 50 full-text + 247 metadata-only · 2,727 article/provision/annex anchors**
+**Current repository snapshot (2026-12-24; `origin/main@89e28ea`): 300 acts — 71 full-text + 229 metadata-only · 6,681 article/provision/annex anchors · 576 confirmed graph edges.**
 
-**Current repository snapshot (2026-08-30): 297 acts, 50 full-text, 247 metadata-only, 567 confirmed graph relationships, 0 needs_review, health 100/100.** The repository `INDEX.md`, `metadata/acts/`, and generated reports remain the canonical complete list; this page is a human-readable overview.
+Health is 100/100 with 0 warnings and 0 needs_review. This is a technical integrity score, not a legal-validity rating. The status field is `unknown` for 202 acts; consult official sources before relying on any status value.
 
-Recent merged additions on `main` include the ConstructPlus chain, OUG 82/2025, the 2024–2026 MDLPA/MTI acts, HG 394/2016, HG 485/2020, HG 336/2023, HG 419/2018 and the historical procurement acts through OUG 34/2006. The 50-full-text milestone remains complete; the corpus now contains 297 acts.
+The detailed examples below are historical and may not reflect current import state. The repository inventory and metadata are canonical.
 
 ## Full-text imports
 
@@ -388,13 +388,13 @@ legi/lege-10-1995.md#art-22
 legi/hg-343-2017.md#art-3
 ```
 
-The citation index is at `citations/citation-index.json` — 2,727 anchors across 50 full-text acts, including article, provision, and annex anchors.
+The citation index is at `citations/citation-index.json` — 6,681 anchors across 71 full-text acts, including article, provision, and annex anchors.
 
 ## Cross-reference graph
 
 Auto-detected references between acts are in `cross-references/`. Use `relationships-diff.md` to see which `related_acts` fields in metadata may need updating.
 
-Current graph snapshot at legal `origin/main` `ae0f7ec`: 297 nodes, 567 confirmed edges, 0 needs_review edges.
+Current graph snapshot at legal `origin/main` `89e28ea`: 300 nodes, 576 confirmed edges, 48 auto-detected references, 0 unresolved.
 
 ## Import policy
 

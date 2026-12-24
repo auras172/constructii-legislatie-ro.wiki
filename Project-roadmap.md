@@ -53,40 +53,30 @@ Done:
 - NE 012 concrete norm series — NE 012/1-2007, NE 012/2-2010, NE 012/1-2022, NE 012/2-2022 metadata-only entries.
 - ISC governance — OG 63/2001 and HG 525/2013 metadata-only entries.
 
-Next priority candidates:
+## Next priorities (reconciled 2026-12-24)
 
-1. Resolve HG 343/2017 article heading/count ambiguity.
-2. Add automated checks for `OFFICIAL_TEXT_START` / `OFFICIAL_TEXT_END` and import-log presence.
-3. Keep `ocki-manifest.json` and generated reports synced after each import.
-4. Continue source-backed metadata-only expansion from the MDLPA backlog.
-5. Continue source-backed relationship promotion after focused audits.
-6. P 100-1/2013 — DONE.
-7. NP 007-2025 — DONE.
-8. NP 133-2022 Vol. I-III — DONE.
-9. CR 6-2013 — DONE.
-10. P 118/2-2013 — DONE.
-11. P 118/3-2015 — DONE.
-12. ISCIR starter prescriptions — DONE for PT A1/PT R1/PT R2/PT R3/PT R8/PT CR4/PT CR8/PT C1/PT C4/PT C6/PT C7/PT C8/PT C9/PT C10; Ordin 663/2010 PT C package coverage is complete for tracked entries, and tracked Ordin 1404/2010 PT R package entries now include PT R1, PT R2, PT R3, and PT R8.
-13. ANRE authorization/racordare — DONE for Ordin 66/2023, Ordin 65/2024, Ordin 59/2013, Ordin 17/2022, Ordin 81/2022, Ordin 133/2022, Ordin 4/2023, Ordin 70/2023, Ordin 20/2025, Ordin 15/2026, Ordin 53/2024, Ordin 60/2024, Ordin 160/2020, Ordin 68/2020, Ordin 22/2020, Ordin 16/2021, HG 90/2008; continue only with source-backed amendments.
-14. NE 012 concrete norm series — DONE for 2007/2010 historical entries and 2022 active successors.
-15. ISC governance starters — DONE for OG 63/2001 and HG 525/2013.
-16. NP 086-2005 — DONE as historical predecessor for P 118/2-2013.
-17. RTC 3-2022 — DONE as metadata-only ghid with MDLPA / Monitorul Oficial provenance.
-18. 100-act milestone — DONE after the metadata-only imports through PR #299; status refreshes continued through PRs #302, #304, #310, #311, and subsequent imports through PR #374.
+1. Continue the 100-full-text milestone tracked in [issue #625](https://github.com/auras172/constructii-legislatie-ro/issues/625): the current main snapshot has 71 full-text acts, so 29 remain. Select each candidate from a fresh audit and deduplicate against the current main branch.
+2. Audit the 202 metadata entries whose recorded status is `unknown`; prioritize by use and legal impact, and record official-source evidence and check dates. Do not infer status from the repository health score.
+3. Keep generated README, index, inventory, manifest, health report, and graph artifacts synchronized after corpus changes.
+4. Continue source-backed metadata and relationship work only when official evidence and supported repository relationship types are available.
 
-Each full-text import should include an import log.
+Every full-text upgrade remains a separate, source-audited change with an import log and validation evidence.
 
-## Current snapshot (2026-08-30)
+## Current snapshot (2026-12-24; repository `origin/main@89e28ea`)
 
-- 297 acts tracked
-- 50 full-text imports
-- 247 metadata-only entries
-- 567 confirmed graph relationships
+- 300 acts tracked
+- 71 full-text imports
+- 229 metadata-only entries
+- 576 confirmed graph relationships
+- 48 auto-detected graph references; 0 unresolved
+- 6,681 citation anchors
+- Metadata status values: 202 unknown, 80 active, 16 repealed, 2 partially repealed
 - Health 100/100, 0 warnings, 0 needs_review
-- The current snapshot is `origin/main@ae0f7ec`; PR #614 (HG 419/2018) is merged and included.
+- Health measures technical repository integrity, not legal validity. PR #654 is merged and included.
+- Generated README/INDEX/inventory reconciliation is pending in [PR #660](https://github.com/auras172/constructii-legislatie-ro/pull/660); this snapshot is derived from main at `89e28ea`.
 
-- 297 acts tracked: 50 full-text and 247 metadata-only.
-- 297 graph nodes, 567 confirmed relationships, 0 `needs_review`.
+- 300 acts tracked: 71 full-text and 229 metadata-only.
+- 300 graph nodes, 576 confirmed relationships, 48 auto-detected references, 0 unresolved.
 - Health 100/100; continue source-backed imports one focused PR at a time.
 
 ## Phase 2 — Relationship graph
@@ -98,7 +88,7 @@ Goal: make the repository useful as a knowledge graph.
 - Amending acts — schema support added.
 - Stable anchor conventions.
 - Provenance per relationship.
-- Graph review complete as of PR #104; current generated graph at legal `origin/main` `ae0f7ec`: 297 nodes, 567 confirmed edges, 0 needs_review edges.
+- Graph review complete as of PR #104; current generated graph at legal `origin/main` `89e28ea`: 300 nodes, 576 confirmed edges, 48 auto-detected references, 0 unresolved.
 
 ## Phase 3 — Public browsing
 
