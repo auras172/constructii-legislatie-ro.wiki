@@ -40,7 +40,7 @@ The project keeps construction-related Romanian legal references in a Git-friend
 - [[Project status]]
 - [[Metadata model]]
 - [[Contribution guide]]
-- [[Contribution guide#non-technical-contributors|Non-technical contributors]]
+- [[Non-technical contributors]]
 - [[Project roadmap]]
 - [[Website]]
 - [[Disclaimer]]
